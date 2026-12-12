@@ -1,898 +1,886 @@
-!DOCTYPE html
-html lang=cs class=scroll-smooth
-head
-  meta charset=UTF-8 
-  meta name=viewport content=width=device-width, initial-scale=1.0 
-  titledejmihlavu.cz — Opravy hlav Gazda  Tlakování, rovnání a svařování hlav motorůtitle
-  meta name=description content=Přesné strojní opracování hlav motorů v dílně Opravy hlav Gazda v Horních Jirčanech (5 min od Jesenice a D0). Tlakování, rovnání na magnetce, svařování prasklin, sedla, vodítka i odvrtávání zalomených žhaviček. 
+<!DOCTYPE html>
+<html lang="cs" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dejmihlavu.cz — Opravy hlav Gazda | Tlakování, rovnání a svařování hlav motorů</title>
+  <meta name="description" content="Přesné strojní opracování hlav motorů v dílně Opravy hlav Gazda v Horních Jirčanech (5 min od Jesenice a D0). Tlakování, rovnání na magnetce, svařování prasklin, sedla, vodítka i odvrtávání zalomených žhaviček." />
 
-  !-- Google Fonts Space Grotesk + Inter + JetBrains Mono --
-  link rel=preconnect href=httpsfonts.googleapis.com 
-  link rel=preconnect href=httpsfonts.gstatic.com crossorigin 
-  link href=httpsfonts.googleapis.comcss2family=Interwght@400;500;600;700&family=JetBrains+Monowght@400;500;600;700&family=Space+Groteskwght@600;700&display=swap rel=stylesheet 
+  <!-- Google Fonts: Space Grotesk + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
-  !-- Tailwind CSS --
-  script src=httpscdn.tailwindcss.comscript
-  script
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
     tailwind.config = {
-      theme {
-        extend {
-          fontFamily {
-            sans ['Inter', 'system-ui', 'sans-serif'],
-            display ['Space Grotesk', 'system-ui', 'sans-serif'],
-            mono ['JetBrains Mono', 'monospace'],
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+            display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
           },
-          colors {
-            canvas '#F8FAFC',
-            surface '#FFFFFF',
-            subtle '#F1F5F9',
-            hairline '#E2E8F0',
-            ink '#0F172A',
-            steel '#475569',
-            muted '#64748B',
-            signal '#EA580C',
-            signalHover '#C2410C',
-            emeraldOk '#059669',
+          colors: {
+            canvas: '#F8FAFC',
+            surface: '#FFFFFF',
+            subtle: '#F1F5F9',
+            hairline: '#E2E8F0',
+            ink: '#0F172A',
+            steel: '#475569',
+            muted: '#64748B',
+            signal: '#EA580C',
+            signalHover: '#C2410C',
+            emeraldOk: '#059669',
           },
         },
       },
     };
-  script
+  </script>
 
-  style
-     Jemná světlá technická mřížka pro placeholdery fotek z dílny 
+  <style>
+    /* Jemná světlá technická mřížka pro placeholdery fotek z dílny */
     .blueprint-light {
-      background-color #F8FAFC;
-      background-image
-        linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
-      background-size 20px 20px;
+      background-color: #F8FAFC;
+      background-image:
+        linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+      background-size: 20px 20px;
     }
 
-     Aktivní stav položek v kalkulačce 
-    .calc-checkboxchecked + .calc-card {
-      border-color #EA580C;
-      background-color #FFF7ED;
+    /* Aktivní stav položek v kalkulačce */
+    .calc-checkbox:checked + .calc-card {
+      border-color: #EA580C;
+      background-color: #FFF7ED;
     }
-    .calc-checkboxchecked + .calc-card .check-box {
-      background-color #EA580C;
-      border-color #EA580C;
-      color #FFFFFF;
+    .calc-checkbox:checked + .calc-card .check-box {
+      background-color: #EA580C;
+      border-color: #EA580C;
+      color: #FFFFFF;
     }
 
-     Aktivní stav klikacích štítků v rychlé poptávce 
+    /* Aktivní stav klikacích štítků v rychlé poptávce */
     .task-chip.active {
-      border-color #EA580C;
-      background-color #FFF7ED;
-      color #EA580C;
+      border-color: #EA580C;
+      background-color: #FFF7ED;
+      color: #EA580C;
+      font-weight: 600;
     }
-  style
+  </style>
 
-  !-- Lokální SEO Schema.org --
-  script type=applicationld+json
+  <!-- Lokální SEO Schema.org JSON-LD -->
+  <script type="application/ld+json">
   {
-    @context httpsschema.org,
-    @type AutoRepair,
-    name dejmihlavu.cz — Opravy hlav Gazda,
-    alternateName Opravy hlav Gazda,
-    description Specializovaná dílna na opravy, tlakování, rovnání, svařování a repase hlav motorů v Horních Jirčanech.,
-    telephone +420608308253,
-    url httpsdejmihlavu.cz,
-    openingHours Mo-Fr 0800-1600,
-    address {
-      @type PostalAddress,
-      addressLocality Horní Jirčany, Jesenice,
-      postalCode 252 42,
-      addressRegion Praha-západ,
-      addressCountry CZ
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "dejmihlavu.cz — Opravy hlav Gazda",
+    "alternateName": "Opravy hlav Gazda",
+    "description": "Specializovaná dílna na opravy, tlakování, rovnání, svařování a repase hlav motorů v Horních Jirčanech.",
+    "telephone": "+420608308253",
+    "email": "info@dejmihlavu.cz",
+    "url": "https://dejmihlavu.cz",
+    "openingHours": "Mo-Fr 08:00-16:00",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Horní Jirčany, Jesenice",
+      "postalCode": "252 42",
+      "addressRegion": "Praha-západ",
+      "addressCountry": "CZ"
     },
-    aggregateRating {
-      @type AggregateRating,
-      ratingValue 4.6,
-      reviewCount 33
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "33"
     },
-    areaServed [Horní Jirčany, Jesenice, Praha-západ, Praha 4, Dolní Břežany, Říčany]
+    "areaServed": ["Horní Jirčany", "Jesenice", "Praha-západ", "Praha 4", "Dolní Břežany", "Říčany"]
   }
-  script
-head
-body class=bg-canvas text-ink font-sans antialiased selectionbg-signal selectiontext-white pb-20 mdpb-0
+  </script>
+</head>
+<body class="bg-canvas text-ink font-sans antialiased selection:bg-signal selection:text-white pb-20 md:pb-0">
 
-  !-- =====================================================================
+  <!-- =====================================================================
        KONFIGURACE WEBU (snadná úprava údajů, cen, Google odkazů a recenzí)
-       ===================================================================== --
-  script
+       ===================================================================== -->
+  <script>
     const SITE_CONFIG = {
-      brandName dejmihlavu.cz,
-      workshopName Opravy hlav Gazda,
-      phoneFull +420 608 308 253,
-      phoneDisplay 608 308 253,
-      phoneHref tel+420608308253,
-      smsBase sms+420608308253,
-      whatsappBase httpswa.me420608308253,
-      email info@dejmihlavu.cz,
-      address Horní Jirčany, 252 42 Jesenice (Praha-západ),
-      locationNote 5 min od Jesenice a exitu 3 z D0,
-      openingHours Po–Pá 800–1600 (předání po tel. domluvě),
+      brandName: 'dejmihlavu.cz',
+      workshopName: 'Opravy hlav Gazda',
+      phoneFull: '+420 608 308 253',
+      phoneDisplay: '608 308 253',
+      phoneHref: 'tel:+420608308253',
+      smsBase: 'sms:+420608308253',
+      whatsappBase: 'https://wa.me/420608308253',
+      email: 'info@dejmihlavu.cz',
+      address: 'Horní Jirčany, 252 42 Jesenice (Praha-západ)',
+      locationNote: '5 min od Jesenice a exitu 3 z D0',
+      openingHours: 'Po–Pá 8:00–16:00 (předání po tel. domluvě)',
+      googleProfileUrl: 'https://www.google.com/maps/search/?api=1&query=Opravy+hlav+Pohl+Horn%C3%AD+Jir%C4%8Dany',
+      googleRating: '4,6',
+      googleReviewCount: 33,
+      mapyCzUrl: 'https://mapy.cz/zakladni?q=Horn%C3%AD%20Jir%C4%8Dany%2C%20252%2042%20Jesenice',
+      googleReviews: [],
 
-       Odkaz na profil a recenze na Google Mapách (4,6 ★  33 hodnocení)
-      googleProfileUrl httpswww.google.commapssearchapi=1&query=Opravy+hlav+Pohl+Horn%C3%AD+Jir%C4%8Dany,
-      googleRating 4,6,
-      googleReviewCount 33,
-      mapyCzUrl httpsmapy.czzakladniq=Horn%C3%AD%20Jir%C4%8Dany%2C%20252%2042%20Jesenice,
-
-       7 karet služeb
-      services [
+      // 7 karet služeb
+      services: [
         {
-          code 01,
-          name Tlakování hlav,
-          desc Tlaková zkouška vodního pláště pro odhalení skrytých prasklin a netěsností před dalším opracováním.,
-          price 900 Kč,
-          icon `svg class=w-5 h-5 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=1.8circle cx=12 cy=12 r=8.5path stroke-linecap=round d=M12 12l3.5-3.5M12 6.5v1.5M6.5 12H8M16 12h1.5circle cx=12 cy=12 r=1.5 fill=currentColorsvg`
+          code: '01',
+          name: 'Tlakování hlav',
+          price: 'od 900 Kč',
+          desc: 'Tlaková zkouška vodního pláště pro spolehlivé odhalení skrytých prasklin a netěsností před zahájením dalšího opracování.',
+          icon: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path stroke-linecap="round" d="M12 12l3.5-3.5M12 6.5v1.5M6.5 12H8M16 12h1.5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>`
         },
         {
-          code 02,
-          name Rovnání a broušení,
-          desc Přesné srovnání dosedací plochy hlavy na magnetické rovinné brusce (magnetce).,
-          price 700 Kč,
-          icon `svg class=w-5 h-5 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=1.8path stroke-linecap=round d=M3 16h18M5 19h14M6 12h12V7H6v5zpath stroke-linecap=round d=M9 4v3M15 4v3svg`
+          code: '02',
+          name: 'Rovnání a broušení',
+          price: 'od 700 Kč',
+          desc: 'Přesné srovnání dosedací plochy hlavy na magnetické rovinné brusce (magnetce) pro dokonalé sednutí nového těsnění.',
+          icon: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M3 16h18M5 19h14M6 12h12V7H6v5z"/><path stroke-linecap="round" d="M9 4v3M15 4v3"/></svg>`
         },
         {
-          code 03,
-          name Frézování sedel ventilů,
-          desc Obnova přesné geometrie a úhlů ventilových sedel pro dokonalou těsnost.,
-          price 50 Kč  ks,
-          icon `svg class=w-5 h-5 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=1.8path stroke-linecap=round stroke-linejoin=round d=M12 3v11M8 14h8l2 4H6l2-4zM4 20h16svg`
+          code: '03',
+          name: 'Frézování sedel ventilů',
+          price: 'od 50 Kč / ks',
+          desc: 'Obnova přesné geometrie a úhlů ventilových sedel pro stoprocentní těsnost spalovacího prostoru a správnou kompresi.',
+          icon: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v11M8 14h8l2 4H6l2-4zM4 20h16"/></svg>`
         },
         {
-          code 04,
-          name Broušení a lapování ventilů,
-          desc Přesné přebroušení těsnicích ploch ventilů a jejich zabroušení (lapování) do sedel.,
-          price 20 + 130 Kč  ks,
-          icon `svg class=w-5 h-5 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=1.8path stroke-linecap=round stroke-linejoin=round d=M10.5 4h3v9.5c0 1.8 1.7 3.2 3.5 3.8H7c1.8-.6 3.5-2 3.5-3.8V4zpath stroke-linecap=round d=M5 20h14svg`
+          code: '04',
+          name: 'Broušení a lapování ventilů',
+          price: '20 + 130 Kč / ks',
+          desc: 'Přesné přebroušení těsnicích ploch ventilů (20 Kč/ks) a jejich následné zabroušení — lapování do sedel (130 Kč/ks).',
+          icon: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 4h3v9.5c0 1.8 1.7 3.2 3.5 3.8H7c1.8-.6 3.5-2 3.5-3.8V4z"/><path stroke-linecap="round" d="M5 20h14"/></svg>`
         },
         {
-          code 05,
-          name Výměna vodítek ventilů,
-          desc Vylisování opotřebených vodítek, nalisování nových a vystružení na přesnou vůli.,
-          price 70 – 100 Kč  ks,
-          icon `svg class=w-5 h-5 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=1.8rect x=8 y=6 width=8 height=12 rx=1path stroke-linecap=round d=M12 2v20M5 10h3M16 10h3M5 14h3M16 14h3svg`
+          code: '05',
+          name: 'Výměna vodítek ventilů',
+          price: '70 – 100 Kč / ks',
+          desc: 'Vylisování vyběhaných vodítek, nalisování nových a jejich přesné vystružení na předepsanou provozní vůli dříku.',
+          icon: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="6" width="8" height="12" rx="1"/><path stroke-linecap="round" d="M12 2v20M5 10h3M16 10h3M5 14h3M16 14h3"/></svg>`
         },
         {
-          code 06,
-          name Svařování prasklých hlav,
-          desc Opravy prasklin mezi ventily, v oblasti předkomůrek nebo vodních kanálů metodou TIG s následným opracováním.,
-          price individuálně,
-          icon `svg class=w-5 h-5 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=1.8path stroke-linecap=round stroke-linejoin=round d=M13 3L6 13h5l-1 8 8-10h-5l0-8zsvg`
+          code: '06',
+          name: 'Svařování prasklých hlav',
+          price: 'individuálně',
+          desc: 'Opravy prasklin mezi ventily, v oblasti předkomůrek nebo vyžraných vodních kanálů metodou TIG s následným opracováním.',
+          icon: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M13 3L6 13h5l-1 8 8-10h-5l0-8z"/></svg>`
         },
         {
-          code 07,
-          name Vytahování a odvrtávání zalomených žhaviček,
-          desc Bezpečné odstranění zalomených žhavicích svíček a obnova závitů bez poškození hlavy.,
-          price 1 000 – 1 500 Kč  ks,
-          icon `svg class=w-5 h-5 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=1.8path stroke-linecap=round stroke-linejoin=round d=M10 3h4v5l-2 2-2-2V3zM12 10v7M9 14l6-1.5M9 17l6-1.5M7 21h10svg`
+          code: '07',
+          name: 'Vytahování a odvrtávání zalomených žhaviček',
+          price: '1 000 – 1 500 Kč / ks',
+          desc: 'Bezpečné odstranění zalomených žhavicích svíček a obnova poškozených závitů bez narušení okolního materiálu hlavy.',
+          icon: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M10 3h4v5l-2 2-2-2V3zM12 10v7M9 14l6-1.5M9 17l6-1.5M7 21h10"/></svg>`
         }
       ],
 
-       Kompletní ceník prací
-      priceList [
-        { name Tlakování hlavy, price 900 Kč },
-        { name Rovnání  broušení roviny, price 700 Kč },
-        { name Mytí hlavy, price 400 Kč },
-        { name Výměna vodítek ventilů, price 70 – 100 Kč  ks },
-        { name Odvrtávání  vytahování zalomených žhaviček, price 1 000 – 1 500 Kč  ks },
-        { name Broušení ventilů, price 20 Kč  ks },
-        { name Lapování ventilů, price 130 Kč  ks },
-        { name Frézování sedla ventilu, price 50 Kč  ks },
-        { name Svařování prasklin, price individuálně dle rozsahu }
-      ],
-
-       Prázdné pole — žádné vymyšlené citace se nezobrazují
-      googleReviews []
+      // Přehledný ceník
+      priceList: [
+        { name: 'Tlakování hlavy', price: '900 Kč' },
+        { name: 'Rovnání / broušení roviny', price: '700 Kč' },
+        { name: 'Mytí hlavy', price: '400 Kč' },
+        { name: 'Výměna vodítek ventilů', price: '70 – 100 Kč / ks' },
+        { name: 'Odvrtávání / vytahování zalomených žhaviček', price: '1 000 – 1 500 Kč / ks' },
+        { name: 'Broušení ventilů', price: '20 Kč / ks' },
+        { name: 'Lapování ventilů', price: '130 Kč / ks' },
+        { name: 'Frézování sedla ventilu', price: '50 Kč / ks' },
+        { name: 'Svařování prasklin', price: 'individuálně dle rozsahu' }
+      ]
     };
-  script
+  </script>
 
-  !-- =====================================================================
-       1. STICKY NAVIGACE
-       ===================================================================== --
-  header class=sticky top-0 z-40 bg-surface95 backdrop-blur-md border-b border-hairline
-    div class=max-w-6xl mx-auto px-4 smpx-6 h-16 smh-18 flex items-center justify-between gap-4
-      !-- Minimalistické vektorové SVG logo stylizovaného ventilu a dosedací roviny --
-      a href=# class=inline-flex items-center gap-3 group focusoutline-none
-        div class=w-10 h-10 rounded-xl bg-canvas border border-hairline group-hoverborder-signal60 flex items-center justify-center transition-colors shrink-0
-          svg class=w-6 h-6 viewBox=0 0 28 28 fill=none xmlns=httpwww.w3.org2000svg
-            path d=M6.5 18A8.5 8.5 0 1 1 21.5 18 stroke=#EA580C stroke-width=1.75 stroke-linecap=round
-            path d=M12.6 5.5H15.4V14C15.4 16 17.4 17.6 19.4 18.3H8.6C10.6 17.6 12.6 16 12.6 14V5.5Z fill=#0F172A
-            line x1=4 y1=21.2 x2=24 y2=21.2 stroke=#0F172A stroke-width=2 stroke-linecap=round
-            line x1=7.5 y1=23.8 x2=20.5 y2=23.8 stroke=#EA580C stroke-width=1.5 stroke-linecap=round
-          svg
-        div
-        div class=leading-tight
-          span class=font-display font-bold text-lg smtext-xl tracking-tight text-ink block
-            dejmihlavuspan class=text-signal.czspan
-          span
-          span class=font-mono text-[11px] text-muted blockOpravy hlav Gazdaspan
-        div
-      a
+  <!-- =====================================================================
+       1. STICKY HLAVIČKA
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between gap-4">
+      <!-- Minimalistické vektorové SVG logo stylizovaného ventilu a dosedací roviny -->
+      <a href="#" class="inline-flex items-center gap-3 group focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-canvas border border-hairline group-hover:border-signal/60 flex items-center justify-center transition-colors shrink-0">
+          <svg class="w-6 h-6" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6.5 18A8.5 8.5 0 1 1 21.5 18" stroke="#EA580C" stroke-width="1.75" stroke-linecap="round"/>
+            <path d="M12.6 5.5H15.4V14C15.4 16 17.4 17.6 19.4 18.3H8.6C10.6 17.6 12.6 16 12.6 14V5.5Z" fill="#0F172A"/>
+            <line x1="4" y1="21.2" x2="24" y2="21.2" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+            <line x1="7.5" y1="23.8" x2="20.5" y2="23.8" stroke="#EA580C" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="font-display font-bold text-lg sm:text-xl tracking-tight text-ink block">
+            dejmihlavu<span class="text-signal">.cz</span>
+          </span>
+          <span class="font-mono text-[11px] text-muted block">Opravy hlav Gazda</span>
+        </div>
+      </a>
 
-      !-- Navigační odkazy --
-      nav class=hidden lgflex items-center gap-6 text-sm font-medium text-steel
-        a href=#sluzby class=hovertext-ink transition-colorsSlužbya
-        a href=#postup class=hovertext-ink transition-colorsPostupa
-        a href=#dilna class=hovertext-ink transition-colorsDílnaa
-        a href=#cenik class=hovertext-ink transition-colorsCeník a kalkulačkaa
-        a href=#recenze class=hovertext-ink transition-colorsRecenzea
-        a href=#kontakt class=hovertext-ink transition-colorsKontakta
-      nav
+      <!-- Navigační odkazy -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-steel">
+        <a href="#sluzby" class="hover:text-ink transition-colors">Služby</a>
+        <a href="#postup" class="hover:text-ink transition-colors">Postup</a>
+        <a href="#dilna" class="hover:text-ink transition-colors">Dílna</a>
+        <a href="#cenik" class="hover:text-ink transition-colors">Ceník</a>
+        <a href="#recenze" class="hover:text-ink transition-colors">Recenze</a>
+        <a href="#kontakt" class="hover:text-ink transition-colors">Kontakt</a>
+      </nav>
 
-      !-- Pravé CTA tlačítko --
-      a href=tel+420608308253 class=inline-flex items-center gap-2 bg-signal hoverbg-signalHover text-white font-mono font-bold text-sm px-4 py-2.5 rounded-xl transition-colors shadow-xs
-        svg class=w-4 h-4 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=2.2
-          path stroke-linecap=round stroke-linejoin=round d=M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z 
-        svg
-        span608 308 253span
-      a
-    div
-  header
+      <!-- Oranžové CTA tlačítko pro zavolání -->
+      <a href="tel:+420608308253" class="inline-flex items-center gap-2 bg-signal hover:bg-signalHover text-white font-mono font-bold text-sm px-4 py-2.5 rounded-xl transition-colors shadow-xs">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        <span>608 308 253</span>
+      </a>
+    </div>
+  </header>
 
-  main
-    !-- =====================================================================
-         2. HERO SEKCE (Čistý úvod bez recenzí)
-         ===================================================================== --
-    section class=py-14 smpy-22 border-b border-hairline bg-surface
-      div class=max-w-6xl mx-auto px-4 smpx-6
-        div class=max-w-3xl
-          div class=inline-flex items-center gap-2 px-3 py-1 rounded-full bg-canvas border border-hairline mb-5
-            span class=w-2 h-2 rounded-full bg-signalspan
-            span class=font-mono text-xs font-semibold text-steelHORNÍ JIRČANY • PRAHA-ZÁPAD (5 MIN OD JESENICE A D0)span
-          div
+  <main>
+    <!-- =====================================================================
+         2. HERO SEKCE
+         ===================================================================== -->
+    <section class="py-14 sm:py-22 border-b border-hairline bg-surface">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-canvas border border-hairline mb-5">
+            <span class="w-2 h-2 rounded-full bg-signal"></span>
+            <span class="font-mono text-xs font-semibold text-steel">HORNÍ JIRČANY • PRAHA-ZÁPAD (5 MIN OD JESENICE A D0)</span>
+          </div>
 
-          h1 class=font-display text-4xl smtext-5xl lgtext-6xl font-bold tracking-tight text-ink leading-[1.08] mb-5
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-ink leading-[1.08] mb-5">
             Opravy, tlakování, rovnání a svařování hlav motorů
-          h1
+          </h1>
 
-          p class=text-base smtext-lg text-steel leading-relaxed mb-8 max-w-2xl
-            Kompletní strojní opracování hlav válců pro osobní i užitkové vozy. Od tlakové zkoušky, mytí a rovnání na magnetce až po výměnu vodítek, svařování prasklin a vytahování zalomených žhaviček.
-          p
+          <p class="text-base sm:text-lg text-steel leading-relaxed mb-8 max-w-2xl">
+            Kompletní strojní opracování hlav válců pro osobní i užitkové vozy v dílně <strong class="text-ink font-semibold">Opravy hlav Gazda</strong>. Od tlakové zkoušky a broušení roviny na magnetce až po frézování sedel, výměnu vodítek, svařování prasklin a vytahování zalomených žhaviček.
+          </p>
 
-          div class=flex flex-col smflex-row items-stretch smitems-center gap-3.5 mb-8
-            a href=tel+420608308253 class=inline-flex items-center justify-center gap-2.5 bg-signal hoverbg-signalHover text-white font-bold px-6 py-4 rounded-xl transition-colors shadow-xs
-              svg class=w-4 h-4 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=2.2
-                path stroke-linecap=round stroke-linejoin=round d=M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z 
-              svg
-              spanZavolat span class=font-mono608 308 253spanspan
-            a
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
+            <a href="tel:+420608308253" class="inline-flex items-center justify-center gap-2.5 bg-signal hover:bg-signalHover text-white font-bold px-6 py-4 rounded-xl transition-colors shadow-xs">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span>Zavolat: <span class="font-mono">608 308 253</span></span>
+            </a>
 
-            a href=#cenik class=inline-flex items-center justify-center gap-2 bg-canvas hoverbg-subtle border border-hairline text-ink font-semibold px-6 py-4 rounded-xl transition-colors
-              spanSpočítat cenu opravyspan
-              span↓span
-            a
-          div
+            <a href="#kontakt" class="inline-flex items-center justify-center gap-2 bg-canvas hover:bg-subtle border border-hairline text-ink font-semibold px-6 py-4 rounded-xl transition-colors">
+              <span>Poptat opravu online</span>
+              <span>↓</span>
+            </a>
+          </div>
 
-          div class=flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono text-steel
-            span✓ Osobní předání v Horních Jirčanechspan
-            span✓ Vlastní magnetka a soustruhspan
-            span✓ Férový postup nejdřív kontrola, pak opravaspan
-          div
-        div
-      div
-    section
+          <!-- 3 body důvěry -->
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono text-steel">
+            <span>✓ Osobní předání v Horních Jirčanech</span>
+            <span>✓ Magnetka a soustruh přímo na dílně</span>
+            <span>✓ Nejdřív tlakovka a přesná cena</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    !-- =====================================================================
-         3. SEKCE SLUŽBY (7 přehledných karet)
-         ===================================================================== --
-    section id=sluzby class=py-16 smpy-24 border-b border-hairline
-      div class=max-w-6xl mx-auto px-4 smpx-6
-        div class=max-w-2xl mb-12
-          span class=font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-2Strojní opracováníspan
-          h2 class=font-display text-3xl smtext-4xl font-bold tracking-tight text-ink mb-3Co na hlavách dělámeh2
-          p class=text-steel text-base
-            Zajišťujeme kompletní mechanické opravy litinových i hliníkových hlav motorů pro osobní i dodávkové vozy.
-          p
-        div
+    <!-- =====================================================================
+         3. SLUŽBY (7 karet)
+         ===================================================================== -->
+    <section id="sluzby" class="py-16 sm:py-24 border-b border-hairline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-12">
+          <span class="font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-2">Strojní opracování</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-ink mb-3">Co na hlavách děláme</h2>
+          <p class="text-steel text-base">
+            Zajišťujeme kompletní mechanické opravy hliníkových i litinových hlav motorů pro osobní i užitkové vozy.
+          </p>
+        </div>
 
-        div id=services-grid class=grid grid-cols-1 mdgrid-cols-2 lggrid-cols-3 gap-5div
-      div
-    section
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
 
-    !-- =====================================================================
-         4. JAK TO PROBÍHÁ (4 číslované kroky)
-         ===================================================================== --
-    section id=postup class=py-16 smpy-24 border-b border-hairline bg-surface
-      div class=max-w-6xl mx-auto px-4 smpx-6
-        div class=max-w-2xl mb-12
-          span class=font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-2Průběh zakázkyspan
-          h2 class=font-display text-3xl smtext-4xl font-bold tracking-tight text-inkJak to probíháh2
-        div
+    <!-- =====================================================================
+         4. JAK TO PROBÍHÁ (4 kroky)
+         ===================================================================== -->
+    <section id="postup" class="py-16 sm:py-24 border-b border-hairline bg-surface">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-12">
+          <span class="font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-2">Průběh zakázky</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-ink">Jak to probíhá</h2>
+        </div>
 
-        div class=grid grid-cols-1 smgrid-cols-2 lggrid-cols-4 gap-6
-          div class=p-6 rounded-2xl bg-canvas border border-hairline
-            span class=font-mono text-xs font-bold text-signal block mb-301span
-            h3 class=font-display font-bold text-lg text-ink mb-2Zavoláte a domluvíme termính3
-            p class=text-sm text-steel leading-relaxed
-              Řeknete nám typ motoru a rozsah problému. Domluvíme předání přímo na dílně v Horních Jirčanech.
-            p
-          div
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="p-6 rounded-2xl bg-canvas border border-hairline">
+            <span class="font-mono text-xs font-bold text-signal block mb-3">01</span>
+            <h3 class="font-display font-bold text-lg text-ink mb-2">Zavoláte a domluvíme předání</h3>
+            <p class="text-sm text-steel leading-relaxed">
+              Řeknete nám, o jaký motor jde a co se stalo. Domluvíme si čas předání přímo na dílně.
+            </p>
+          </div>
 
-          div class=p-6 rounded-2xl bg-canvas border border-hairline
-            span class=font-mono text-xs font-bold text-signal block mb-302span
-            h3 class=font-display font-bold text-lg text-ink mb-2Hlavu přivezeteh3
-            p class=text-sm text-steel leading-relaxed
-              Na místě hlavu prohlédneme, zkontrolujeme stav a potvrdíme si postup prací.
-            p
-          div
+          <div class="p-6 rounded-2xl bg-canvas border border-hairline">
+            <span class="font-mono text-xs font-bold text-signal block mb-3">02</span>
+            <h3 class="font-display font-bold text-lg text-ink mb-2">Hlavu přivezete do Jirčan</h3>
+            <p class="text-sm text-steel leading-relaxed">
+              Na dílně v Horních Jirčanech hlavu prohlédneme, zkontrolujeme stav a potvrdíme postup prací.
+            </p>
+          </div>
 
-          div class=p-6 rounded-2xl bg-canvas border border-hairline
-            span class=font-mono text-xs font-bold text-signal block mb-303span
-            h3 class=font-display font-bold text-lg text-ink mb-2Tlakovka a přesná cenah3
-            p class=text-sm text-steel leading-relaxed
-              Jako první děláme tlakovou zkoušku. Poté vám zavoláme přesnou cenu před samotným opracováním.
-            p
-          div
+          <div class="p-6 rounded-2xl bg-canvas border border-hairline">
+            <span class="font-mono text-xs font-bold text-signal block mb-3">03</span>
+            <h3 class="font-display font-bold text-lg text-ink mb-2">Tlakovka a přesná kalkulace</h3>
+            <p class="text-sm text-steel leading-relaxed">
+              Jako první provádíme tlakovou zkoušku. Poté vám zavoláme přesnou cenu před dalším opracováním.
+            </p>
+          </div>
 
-          div class=p-6 rounded-2xl bg-canvas border border-hairline
-            span class=font-mono text-xs font-bold text-signal block mb-304span
-            h3 class=font-display font-bold text-lg text-ink mb-2Oprava a vyzvednutíh3
-            p class=text-sm text-steel leading-relaxed
-              Hlavu opracujeme, vyčistíme a připravíme k montáži. Jakmile je hotovo, voláme k vyzvednutí.
-            p
-          div
-        div
-      div
-    section
+          <div class="p-6 rounded-2xl bg-canvas border border-hairline">
+            <span class="font-mono text-xs font-bold text-signal block mb-3">04</span>
+            <h3 class="font-display font-bold text-lg text-ink mb-2">Oprava a vyzvednutí</h3>
+            <p class="text-sm text-steel leading-relaxed">
+              Hlavu kompletně opracujeme, vyčistíme a připravíme k montáži. Jakmile je hotovo, voláme k vyzvednutí.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    !-- =====================================================================
-         5. DÍLNA A STROJNÍ VYBAVENÍ (4 připravené placeholdery na fotky)
-         ===================================================================== --
-    section id=dilna class=py-16 smpy-24 border-b border-hairline
-      div class=max-w-6xl mx-auto px-4 smpx-6
-        div class=flex flex-col lgflex-row lgitems-end justify-between gap-6 mb-12
-          div class=max-w-2xl
-            span class=font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-2Dílna Opravy hlav Gazdaspan
-            h2 class=font-display text-3xl smtext-4xl font-bold tracking-tight text-ink mb-3Poctivé strojní zázemíh2
-            p class=text-steel text-base leading-relaxed
-              Zakládáme si na přesnosti v setinách milimetru a čisté strojařině. Pracujeme na magnetické rovinné brusce (magnetce), soustruhu a specializovaných přípravcích pro frézování sedel, výměnu vodítek a tlakové zkoušky přímo v Horních Jirčanech — bez prostředníků.
-            p
-          div
-          div class=font-mono text-xs text-muted bg-surface border border-hairline px-3.5 py-2 rounded-lg self-start lgself-end
-            Tolerance rovinnosti span class=text-ink font-semibold0,01 mmspan
-          div
-        div
+    <!-- =====================================================================
+         5. DÍLNA A VYBAVENÍ (4 čisté placeholdery pro fotky)
+         ===================================================================== -->
+    <section id="dilna" class="py-16 sm:py-24 border-b border-hairline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+          <div class="max-w-2xl">
+            <span class="font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-2">Dílna Opravy hlav Gazda</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-ink mb-3">Poctivé strojní zázemí</h2>
+            <p class="text-steel text-base leading-relaxed">
+              Zakládáme si na přesnosti v setinách milimetru a poctivé strojařině. Pracujeme na magnetické rovinné brusce, soustruhu a specializovaných přípravcích pro opracování sedel, vodítek i tlakové zkoušky přímo v Horních Jirčanech — hlavu předáváte přímo tomu, kdo na ní dělá.
+            </p>
+          </div>
+          <div class="font-mono text-xs text-muted bg-surface border border-hairline px-3.5 py-2 rounded-lg self-start lg:self-end">
+            Tolerance rovinnosti: <span class="text-ink font-semibold">0,01 mm</span>
+          </div>
+        </div>
 
-        div class=grid grid-cols-1 smgrid-cols-2 lggrid-cols-4 gap-5
-          !-- Foto slot 01 --
-          div class=group rounded-2xl bg-surface border border-hairline overflow-hidden
-            div class=aspect-[43] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center relative
-              span class=font-mono text-[11px] text-muted uppercase tracking-wider mb-101  Magnetická rovinná bruskaspan
-              span class=font-mono text-xs text-steel font-mediumimgmagnetka.jpgspan
-            div
-            div class=p-4
-              h3 class=font-display font-bold text-sm text-inkRovnání hlavy na magnetceh3
-              p class=text-xs text-steel mt-1Přebroušení dosedací plochy do zrcadlové roviny.p
-            div
-          div
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Placeholder 01 -->
+          <div class="rounded-2xl bg-surface border border-hairline overflow-hidden">
+            <div class="aspect-[4/3] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center">
+              <span class="font-mono text-[11px] text-muted uppercase tracking-wider mb-1">Foto 01</span>
+              <span class="font-display font-bold text-sm text-ink">Magnetická rovinná bruska</span>
+              <span class="font-mono text-[11px] text-steel mt-1.5">img/magnetka.jpg</span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-display font-bold text-sm text-ink">Magnetická rovinná bruska</h3>
+              <p class="text-xs text-steel mt-1">Přebroušení dosedací plochy hlavy do přesné roviny.</p>
+            </div>
+          </div>
 
-          !-- Foto slot 02 --
-          div class=group rounded-2xl bg-surface border border-hairline overflow-hidden
-            div class=aspect-[43] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center relative
-              span class=font-mono text-[11px] text-muted uppercase tracking-wider mb-102  Tlaková zkouška hlavyspan
-              span class=font-mono text-xs text-steel font-mediumimgtlakovka.jpgspan
-            div
-            div class=p-4
-              h3 class=font-display font-bold text-sm text-inkTlakování vodního pláštěh3
-              p class=text-xs text-steel mt-1Kontrola těsnosti pod tlakem před zahájením oprav.p
-            div
-          div
+          <!-- Placeholder 02 -->
+          <div class="rounded-2xl bg-surface border border-hairline overflow-hidden">
+            <div class="aspect-[4/3] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center">
+              <span class="font-mono text-[11px] text-muted uppercase tracking-wider mb-1">Foto 02</span>
+              <span class="font-display font-bold text-sm text-ink">Tlaková zkouška hlavy</span>
+              <span class="font-mono text-[11px] text-steel mt-1.5">img/tlakovka.jpg</span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-display font-bold text-sm text-ink">Tlaková zkouška hlavy</h3>
+              <p class="text-xs text-steel mt-1">Zkouška těsnosti vodního pláště pod tlakem.</p>
+            </div>
+          </div>
 
-          !-- Foto slot 03 --
-          div class=group rounded-2xl bg-surface border border-hairline overflow-hidden
-            div class=aspect-[43] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center relative
-              span class=font-mono text-[11px] text-muted uppercase tracking-wider mb-103  Soustružnické prácespan
-              span class=font-mono text-xs text-steel font-mediumimgsoustruh.jpgspan
-            div
-            div class=p-4
-              h3 class=font-display font-bold text-sm text-inkVýroba přípravků a úpravyh3
-              p class=text-xs text-steel mt-1Přesné soustružení vodítek, pouzder a přípravků.p
-            div
-          div
+          <!-- Placeholder 03 -->
+          <div class="rounded-2xl bg-surface border border-hairline overflow-hidden">
+            <div class="aspect-[4/3] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center">
+              <span class="font-mono text-[11px] text-muted uppercase tracking-wider mb-1">Foto 03</span>
+              <span class="font-display font-bold text-sm text-ink">Soustružnické práce</span>
+              <span class="font-mono text-[11px] text-steel mt-1.5">img/soustruh.jpg</span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-display font-bold text-sm text-ink">Soustružnické práce</h3>
+              <p class="text-xs text-steel mt-1">Přesné soustružení vodítek, pouzder a dílenských přípravků.</p>
+            </div>
+          </div>
 
-          !-- Foto slot 04 --
-          div class=group rounded-2xl bg-surface border border-hairline overflow-hidden
-            div class=aspect-[43] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center relative
-              span class=font-mono text-[11px] text-muted uppercase tracking-wider mb-104  Opracování sedel a žhavičekspan
-              span class=font-mono text-xs text-steel font-mediumimgsedla-zhavicky.jpgspan
-            div
-            div class=p-4
-              h3 class=font-display font-bold text-sm text-inkSedla, ventily a žhavičkyh3
-              p class=text-xs text-steel mt-1Frézování úhlů sedel a odvrtání zalomených svíček.p
-            div
-          div
-        div
-      div
-    section
+          <!-- Placeholder 04 -->
+          <div class="rounded-2xl bg-surface border border-hairline overflow-hidden">
+            <div class="aspect-[4/3] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center">
+              <span class="font-mono text-[11px] text-muted uppercase tracking-wider mb-1">Foto 04</span>
+              <span class="font-display font-bold text-sm text-ink">Vytažení zalomených žhaviček</span>
+              <span class="font-mono text-[11px] text-steel mt-1.5">img/zhavicky.jpg</span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-display font-bold text-sm text-ink">Vytažení zalomených žhaviček</h3>
+              <p class="text-xs text-steel mt-1">Odvrtání zalomených svíček a obnova původního závitu.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    !-- =====================================================================
-         6. CENÍK, INTERAKTIVNÍ KALKULAČKA & JAK HLAVU PŘIPRAVIT
-         ===================================================================== --
-    section id=cenik class=py-16 smpy-24 border-b border-hairline bg-surface
-      div class=max-w-6xl mx-auto px-4 smpx-6
-        div class=max-w-2xl mb-12
-          span class=font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-2Férové ceny bez háčkůspan
-          h2 class=font-display text-3xl smtext-4xl font-bold tracking-tight text-ink mb-3Orientační ceník a kalkulačkah2
-          p class=text-steel text-base
-            Přesnou cenu vždy potvrzujeme po úvodní prohlídce a tlakové zkoušce. V kalkulačce si můžete rovnou naklikat orientační rozsah opravy podle počtu ventilů.
-          p
-        div
+    <!-- =====================================================================
+         6. ORIENTAČNÍ CENÍK + INTERAKTIVNÍ KALKULAČKA + PŘÍPRAVA HLAVY
+         ===================================================================== -->
+    <section id="cenik" class="py-16 sm:py-24 border-b border-hairline bg-surface">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-12">
+          <span class="font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-2">Férové ceny bez háčků</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-ink mb-3">Orientační ceník a kalkulačka</h2>
+          <p class="text-steel text-base">
+            Přesnou cenu vždy potvrzujeme po úvodní prohlídce a tlakové zkoušce. V kalkulačce si můžete rovnou naklikat orientační odhad podle počtu ventilů.
+          </p>
+        </div>
 
-        div class=grid grid-cols-1 lggrid-cols-12 gap-8 items-start mb-12
-          !-- Levý sloupec (512) Kompletní ceník prací --
-          div class=lgcol-span-5 bg-canvas border border-hairline rounded-2xl overflow-hidden
-            div class=px-6 py-4 bg-surface border-b border-hairline flex items-center justify-between
-              h3 class=font-display font-bold text-lg text-inkKompletní ceník pracíh3
-              span class=font-mono text-xs text-mutedceny v Kčspan
-            div
-            div id=price-table-rows class=divide-y divide-hairlinediv
-            div class=px-6 py-4 bg-surface border-t border-hairline text-xs text-steel leading-relaxed
-              U autoservisů možnost individuální spolupráce. Svařování prasklin oceňujeme podle rozsahu poškození.
-            div
-          div
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+          <!-- Levý sloupec (5/12): Přehledný ceník -->
+          <div class="lg:col-span-5 bg-canvas border border-hairline rounded-2xl overflow-hidden">
+            <div class="px-6 py-4 bg-surface border-b border-hairline flex items-center justify-between">
+              <h3 class="font-display font-bold text-lg text-ink">Přehledný ceník prací</h3>
+              <span class="font-mono text-xs text-muted">ceny v Kč</span>
+            </div>
+            <div id="price-table-rows" class="divide-y divide-hairline"></div>
+            <div class="px-6 py-4 bg-surface border-t border-hairline text-xs text-steel leading-relaxed">
+              U autoservisů možnost individuální spolupráce. Svařování prasklin oceňujeme individuálně dle rozsahu poškození.
+            </div>
+          </div>
 
-          !-- Pravý sloupec (712) Interaktivní orientační kalkulačka --
-          div class=lgcol-span-7 bg-canvas border border-hairline rounded-2xl p-6 smp-8
-            div class=flex flex-col smflex-row smitems-center justify-between gap-4 pb-6 border-b border-hairline
-              div
-                h3 class=font-display font-bold text-xl text-inkInteraktivní orientační kalkulačkah3
-                p class=text-xs text-steel mt-1Zvolte počet ventilů motoru a naklikejte požadované úkonyp
-              div
+          <!-- Pravý sloupec (7/12): Interaktivní kalkulačka odhadu -->
+          <div class="lg:col-span-7 bg-canvas border border-hairline rounded-2xl p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-hairline">
+              <div>
+                <h3 class="font-display font-bold text-xl text-ink">Interaktivní kalkulačka odhadu</h3>
+                <p class="text-xs text-steel mt-1">Zvolte počet ventilů motoru (8V–24V) a vyberte požadované úkony:</p>
+              </div>
 
-              !-- Přepínač ventilů 8V, 12V, 16V, 20V, 24V (výchozí 16V) --
-              div class=inline-flex p-1 rounded-xl bg-surface border border-hairline self-start role=group aria-label=Počet ventilů
-                button type=button data-valves=8 class=valve-btn px-3 py-1.5 rounded-lg font-mono text-xs font-bold text-steel transition-colors cursor-pointer8Vbutton
-                button type=button data-valves=12 class=valve-btn px-3 py-1.5 rounded-lg font-mono text-xs font-bold text-steel transition-colors cursor-pointer12Vbutton
-                button type=button data-valves=16 class=valve-btn px-3 py-1.5 rounded-lg font-mono text-xs font-bold bg-signal text-white transition-colors cursor-pointer16Vbutton
-                button type=button data-valves=20 class=valve-btn px-3 py-1.5 rounded-lg font-mono text-xs font-bold text-steel transition-colors cursor-pointer20Vbutton
-                button type=button data-valves=24 class=valve-btn px-3 py-1.5 rounded-lg font-mono text-xs font-bold text-steel transition-colors cursor-pointer24Vbutton
-              div
-            div
+              <!-- Výběr počtu ventilů: 8V, 12V, 16V, 24V -->
+              <div class="inline-flex p-1 rounded-xl bg-surface border border-hairline self-start" role="group" aria-label="Počet ventilů">
+                <button type="button" data-valves="8" class="valve-btn px-3 py-1.5 rounded-lg font-mono text-xs font-bold text-steel transition-colors cursor-pointer">8V</button>
+                <button type="button" data-valves="12" class="valve-btn px-3 py-1.5 rounded-lg font-mono text-xs font-bold text-steel transition-colors cursor-pointer">12V</button>
+                <button type="button" data-valves="16" class="valve-btn px-3 py-1.5 rounded-lg font-mono text-xs font-bold bg-signal text-white transition-colors cursor-pointer">16V</button>
+                <button type="button" data-valves="24" class="valve-btn px-3 py-1.5 rounded-lg font-mono text-xs font-bold text-steel transition-colors cursor-pointer">24V</button>
+              </div>
+            </div>
 
-            !-- Zaškrtávací položky kalkulačky --
-            div class=grid grid-cols-1 smgrid-cols-2 gap-3 my-6
-              label class=cursor-pointer block
-                input type=checkbox class=calc-checkbox sr-only data-mode=fixed data-min=900 data-max=900 data-label=Tlakování hlavy checked 
-                div class=calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors
-                  div class=flex items-center gap-2.5
-                    span class=check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold✓span
-                    span class=text-sm font-medium text-inkTlakování hlavyspan
-                  div
-                  span class=font-mono text-xs font-semibold text-steel900 Kčspan
-                div
-              label
+            <!-- Zaškrtávací úkony -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-6">
+              <label class="cursor-pointer block">
+                <input type="checkbox" class="calc-checkbox sr-only" data-mode="fixed" data-min="900" data-max="900" data-label="Tlakování hlavy" checked />
+                <div class="calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors">
+                  <div class="flex items-center gap-2.5">
+                    <span class="check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold">✓</span>
+                    <span class="text-sm font-medium text-ink">Tlakování</span>
+                  </div>
+                  <span class="font-mono text-xs font-semibold text-steel">900 Kč</span>
+                </div>
+              </label>
 
-              label class=cursor-pointer block
-                input type=checkbox class=calc-checkbox sr-only data-mode=fixed data-min=700 data-max=700 data-label=Rovnání na magnetce checked 
-                div class=calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors
-                  div class=flex items-center gap-2.5
-                    span class=check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold✓span
-                    span class=text-sm font-medium text-inkRovnání na magnetcespan
-                  div
-                  span class=font-mono text-xs font-semibold text-steel700 Kčspan
-                div
-              label
+              <label class="cursor-pointer block">
+                <input type="checkbox" class="calc-checkbox sr-only" data-mode="fixed" data-min="700" data-max="700" data-label="Rovnání hlavy" checked />
+                <div class="calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors">
+                  <div class="flex items-center gap-2.5">
+                    <span class="check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold">✓</span>
+                    <span class="text-sm font-medium text-ink">Rovnání</span>
+                  </div>
+                  <span class="font-mono text-xs font-semibold text-steel">700 Kč</span>
+                </div>
+              </label>
 
-              label class=cursor-pointer block
-                input type=checkbox class=calc-checkbox sr-only data-mode=fixed data-min=400 data-max=400 data-label=Mytí hlavy checked 
-                div class=calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors
-                  div class=flex items-center gap-2.5
-                    span class=check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold✓span
-                    span class=text-sm font-medium text-inkMytí hlavyspan
-                  div
-                  span class=font-mono text-xs font-semibold text-steel400 Kčspan
-                div
-              label
+              <label class="cursor-pointer block">
+                <input type="checkbox" class="calc-checkbox sr-only" data-mode="fixed" data-min="400" data-max="400" data-label="Mytí hlavy" checked />
+                <div class="calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors">
+                  <div class="flex items-center gap-2.5">
+                    <span class="check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold">✓</span>
+                    <span class="text-sm font-medium text-ink">Mytí</span>
+                  </div>
+                  <span class="font-mono text-xs font-semibold text-steel">400 Kč</span>
+                </div>
+              </label>
 
-              label class=cursor-pointer block
-                input type=checkbox class=calc-checkbox sr-only data-mode=valve data-min=50 data-max=50 data-label=Frézování sedel 
-                div class=calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors
-                  div class=flex items-center gap-2.5
-                    span class=check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold✓span
-                    span class=text-sm font-medium text-inkFrézování sedel (span class=valve-lbl16span×)span
-                  div
-                  span class=font-mono text-xs font-semibold text-steel50 Kčksspan
-                div
-              label
+              <label class="cursor-pointer block">
+                <input type="checkbox" class="calc-checkbox sr-only" data-mode="valve" data-min="70" data-max="100" data-label="Výměna vodítek" />
+                <div class="calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors">
+                  <div class="flex items-center gap-2.5">
+                    <span class="check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold">✓</span>
+                    <span class="text-sm font-medium text-ink">Výměna vodítek (<span class="valve-lbl">16</span>×)</span>
+                  </div>
+                  <span class="font-mono text-xs font-semibold text-steel">70–100 Kč/ks</span>
+                </div>
+              </label>
 
-              label class=cursor-pointer block
-                input type=checkbox class=calc-checkbox sr-only data-mode=valve data-min=20 data-max=20 data-label=Broušení ventilů 
-                div class=calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors
-                  div class=flex items-center gap-2.5
-                    span class=check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold✓span
-                    span class=text-sm font-medium text-inkBroušení ventilů (span class=valve-lbl16span×)span
-                  div
-                  span class=font-mono text-xs font-semibold text-steel20 Kčksspan
-                div
-              label
+              <label class="cursor-pointer block">
+                <input type="checkbox" class="calc-checkbox sr-only" data-mode="valve" data-min="150" data-max="150" data-label="Broušení a lapování ventilů" />
+                <div class="calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors">
+                  <div class="flex items-center gap-2.5">
+                    <span class="check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold">✓</span>
+                    <span class="text-sm font-medium text-ink">Broušení a lapování (<span class="valve-lbl">16</span>×)</span>
+                  </div>
+                  <span class="font-mono text-xs font-semibold text-steel">150 Kč/ks</span>
+                </div>
+              </label>
 
-              label class=cursor-pointer block
-                input type=checkbox class=calc-checkbox sr-only data-mode=valve data-min=130 data-max=130 data-label=Lapování ventilů 
-                div class=calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors
-                  div class=flex items-center gap-2.5
-                    span class=check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold✓span
-                    span class=text-sm font-medium text-inkLapování ventilů (span class=valve-lbl16span×)span
-                  div
-                  span class=font-mono text-xs font-semibold text-steel130 Kčksspan
-                div
-              label
+              <label class="cursor-pointer block">
+                <input type="checkbox" class="calc-checkbox sr-only" data-mode="valve" data-min="50" data-max="50" data-label="Frézování sedel" />
+                <div class="calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors">
+                  <div class="flex items-center gap-2.5">
+                    <span class="check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold">✓</span>
+                    <span class="text-sm font-medium text-ink">Frézování sedel (<span class="valve-lbl">16</span>×)</span>
+                  </div>
+                  <span class="font-mono text-xs font-semibold text-steel">50 Kč/ks</span>
+                </div>
+              </label>
 
-              label class=cursor-pointer block smcol-span-2
-                input type=checkbox class=calc-checkbox sr-only data-mode=valve data-min=70 data-max=100 data-label=Výměna vodítek 
-                div class=calc-card p-3.5 rounded-xl bg-surface border border-hairline flex items-center justify-between gap-2 transition-colors
-                  div class=flex items-center gap-2.5
-                    span class=check-box w-4 h-4 rounded border border-slate-300 flex items-center justify-center text-[10px] font-bold✓span
-                    span class=text-sm font-medium text-inkVýměna vodítek ventilů (span class=valve-lbl16span×)span
-                  div
-                  span class=font-mono text-xs font-semibold text-steel70–100 Kčksspan
-                div
-              label
+              <!-- Počet zalomených žhaviček (0–6 ks) -->
+              <div class="sm:col-span-2 p-3.5 rounded-xl bg-surface border border-hairline flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <span class="text-sm font-medium text-ink block">Počet zalomených žhaviček (odvrtávání / vytahování)</span>
+                  <span class="font-mono text-[11px] text-muted">1 000 – 1 500 Kč / ks</span>
+                </div>
+                <div class="inline-flex items-center gap-2">
+                  <button type="button" id="glow-minus" class="w-8 h-8 rounded-lg bg-canvas hover:bg-subtle border border-hairline font-mono font-bold text-ink cursor-pointer" aria-label="Snížit počet žhaviček">−</button>
+                  <span id="glow-count" class="w-14 text-center font-mono text-sm font-bold text-ink">0 ks</span>
+                  <button type="button" id="glow-plus" class="w-8 h-8 rounded-lg bg-canvas hover:bg-subtle border border-hairline font-mono font-bold text-ink cursor-pointer" aria-label="Zvýšit počet žhaviček">+</button>
+                </div>
+              </div>
+            </div>
 
-              !-- Počet zalomených žhaviček (0–6 ks) --
-              div class=smcol-span-2 p-3.5 rounded-xl bg-surface border border-hairline flex flex-wrap items-center justify-between gap-3
-                div
-                  span class=text-sm font-medium text-ink blockPočet zalomených žhaviček (odvrtání  vytažení)span
-                  span class=font-mono text-[11px] text-muted1 000 – 1 500 Kč  ksspan
-                div
-                div class=inline-flex items-center gap-2
-                  button type=button id=glow-minus class=w-8 h-8 rounded-lg bg-canvas hoverbg-subtle border border-hairline font-mono font-bold text-ink cursor-pointer aria-label=Snížit počet žhaviček−button
-                  span id=glow-count class=w-14 text-center font-mono text-sm font-bold text-ink0 ksspan
-                  button type=button id=glow-plus class=w-8 h-8 rounded-lg bg-canvas hoverbg-subtle border border-hairline font-mono font-bold text-ink cursor-pointer aria-label=Zvýšit počet žhaviček+button
-                div
-              div
-            div
+            <!-- Okamžitý výpočet orientačního rozpětí ceny -->
+            <div class="p-5 rounded-xl bg-surface border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <span class="font-mono text-xs text-muted uppercase block">Orientační odhad celkem</span>
+                <span id="calc-result" class="font-mono text-2xl sm:text-3xl font-bold text-ink">2 000 Kč</span>
+              </div>
+              <button type="button" id="transfer-calc-btn" class="inline-flex items-center justify-center gap-2 bg-signal hover:bg-signalHover text-white font-bold text-sm px-5 py-3.5 rounded-xl transition-colors cursor-pointer">
+                <span>Přenést odhad do poptávky</span>
+                <span>↓</span>
+              </button>
+            </div>
+          </div>
+        </div>
 
-            !-- Výsledný odhad a tlačítko pro přenos do poptávky --
-            div class=p-5 rounded-xl bg-surface border border-hairline flex flex-col smflex-row smitems-center justify-between gap-4
-              div
-                span class=font-mono text-xs text-muted uppercase blockOrientační odhad celkemspan
-                span id=calc-result class=font-mono text-2xl smtext-3xl font-bold text-ink2 000 Kčspan
-              div
-              button type=button id=transfer-calc-btn class=inline-flex items-center justify-center gap-2 bg-signal hoverbg-signalHover text-white font-bold text-sm px-5 py-3.5 rounded-xl transition-colors cursor-pointer
-                spanPřenést odhad do poptávkyspan
-                span↓span
-              button
-            div
-          div
-        div
+        <!-- Jak hlavu připravit před předáním -->
+        <div id="priprava" class="p-6 sm:p-8 rounded-2xl bg-canvas border border-hairline">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-1">Praktický postup pro zákazníky</span>
+              <h3 class="font-display text-2xl font-bold text-ink">Jak hlavu připravit před předáním</h3>
+            </div>
+            <span class="font-mono text-xs text-steel">Ušetříte čas i náklady za demontáž příslušenství</span>
+          </div>
 
-        !-- Jak hlavu připravit před předáním --
-        div id=priprava class=p-6 smp-8 rounded-2xl bg-canvas border border-hairline
-          div class=flex flex-col mdflex-row mditems-center justify-between gap-4 mb-6
-            div
-              span class=font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-1Praktické doporučeníspan
-              h3 class=font-display text-2xl font-bold text-inkJak hlavu připravit před předánímh3
-            div
-            span class=font-mono text-xs text-steelUšetříte čas i peníze za demontáž příslušenstvíspan
-          div
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="p-4 rounded-xl bg-surface border border-hairline flex items-start gap-3">
+              <span class="font-mono text-xs font-bold text-signal mt-0.5">01</span>
+              <p class="text-sm text-steel leading-relaxed">
+                <strong class="text-ink">Sundejte sací a výfukové svody, turbo, vstřikovače, čidla a termostat</strong> včetně vnějších držáků a domečků.
+              </p>
+            </div>
 
-          div class=grid grid-cols-1 mdgrid-cols-2 gap-4
-            div class=p-4 rounded-xl bg-surface border border-hairline flex items-start gap-3
-              span class=font-mono text-xs font-bold text-signal mt-0.501span
-              p class=text-sm text-steel leading-relaxed
-                strong class=text-inkSundejte vnější příslušenstvístrong sací a výfukové svody, turbo, vstřikovače, teplotní čidla a termostat.
-              p
-            div
+            <div class="p-4 rounded-xl bg-surface border border-hairline flex items-start gap-3">
+              <span class="font-mono text-xs font-bold text-signal mt-0.5">02</span>
+              <p class="text-sm text-steel leading-relaxed">
+                <strong class="text-ink">Ideálně také sundejte vačky (vačkové hřídele) předem</strong> — urychlíte tím příjem i samotné opracování hlavy.
+              </p>
+            </div>
 
-            div class=p-4 rounded-xl bg-surface border border-hairline flex items-start gap-3
-              span class=font-mono text-xs font-bold text-signal mt-0.502span
-              p class=text-sm text-steel leading-relaxed
-                strong class=text-inkVačkové hřídele si demontujte předem samistrong — ušetříte čas i práci na dílně.
-              p
-            div
+            <div class="p-4 rounded-xl bg-surface border border-hairline flex items-start gap-3">
+              <span class="font-mono text-xs font-bold text-signal mt-0.5">03</span>
+              <p class="text-sm text-steel leading-relaxed">
+                <strong class="text-ink">Ventily s pružinami klidně nechte v hlavě</strong>, pokud nemáte stahovák — odstrojení ventilů zvládneme u nás na dílně.
+              </p>
+            </div>
 
-            div class=p-4 rounded-xl bg-surface border border-hairline flex items-start gap-3
-              span class=font-mono text-xs font-bold text-signal mt-0.503span
-              p class=text-sm text-steel leading-relaxed
-                strong class=text-inkVentily s pružinami klidně nechte v hlavěstrong, pokud nemáte přípravek — odstrojení ventilů zvládneme u nás.
-              p
-            div
+            <div class="p-4 rounded-xl bg-surface border border-hairline flex items-start gap-3">
+              <span class="font-mono text-xs font-bold text-signal mt-0.5">04</span>
+              <p class="text-sm text-steel leading-relaxed">
+                <strong class="text-ink">Zbavte hlavu hrubých nečistot</strong> a zbytků oleje, ať ji můžeme rovnou upnout a natlakovat.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            div class=p-4 rounded-xl bg-surface border border-hairline flex items-start gap-3
-              span class=font-mono text-xs font-bold text-signal mt-0.504span
-              p class=text-sm text-steel leading-relaxed
-                strong class=text-inkHlavu zbavte hrubých nečistot a olejestrong, ať ji můžeme rovnou upnout a natlakovat.
-              p
-            div
-          div
-        div
-      div
-    section
+    <!-- =====================================================================
+         7. RECENZE Z GOOGLU (pouze jedna sekce dole před kontaktem)
+         ===================================================================== -->
+    <section id="recenze" class="py-16 sm:py-24 border-b border-hairline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="p-6 sm:p-10 rounded-2xl bg-surface border border-hairline flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="space-y-3 max-w-2xl">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-canvas border border-hairline">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+              </svg>
+              <span class="font-mono text-xs font-bold text-ink">Recenze z Googlu</span>
+            </div>
 
-    !-- =====================================================================
-         7. RECENZE Z GOOGLU (JEDINÁ sekce recenzí — 4,6  5 z 33 hodnocení)
-         ===================================================================== --
-    section id=recenze class=py-16 smpy-24 border-b border-hairline
-      div class=max-w-6xl mx-auto px-4 smpx-6
-        div class=p-6 smp-10 rounded-2xl bg-surface border border-hairline flex flex-col lgflex-row lgitems-center justify-between gap-8
-          div class=space-y-3 max-w-2xl
-            div class=inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-canvas border border-hairline
-              svg class=w-4 h-4 shrink-0 viewBox=0 0 24 24
-                path fill=#4285F4 d=M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z
-                path fill=#34A853 d=M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z
-                path fill=#FBBC05 d=M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z
-                path fill=#EA4335 d=M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z
-              svg
-              span class=font-mono text-xs font-bold text-inkHodnocení na Google Mapáchspan
-            div
+            <div class="flex flex-wrap items-baseline gap-3">
+              <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-ink">4,6 / 5</h2>
+              <div class="flex items-center gap-0.5 text-amber-400 text-lg" aria-label="Hodnocení 4,6 z 5 hvězdiček">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <span class="font-mono text-sm font-semibold text-steel">33 hodnocení na Google Mapách</span>
+            </div>
 
-            div class=flex flex-wrap items-baseline gap-3
-              h2 class=font-display text-3xl smtext-4xl font-bold tracking-tight text-ink4,6  5h2
-              div class=flex items-center gap-0.5 text-amber-400 text-lg aria-label=Hodnocení 4,6 z 5 hvězdiček
-                span★spanspan★spanspan★spanspan★spanspan★span
-              div
-              span class=font-mono text-sm font-semibold text-steel(33 hodnocení na Google Mapách)span
-            div
+            <p class="text-sm sm:text-base text-steel leading-relaxed">
+              Ověřené hodnocení řidičů a autoservisů z Prahy a okolí. Všechny recenze si můžete zobrazit přímo na našem profilu na Google Mapách.
+            </p>
+          </div>
 
-            p class=text-sm smtext-base text-steel leading-relaxed
-              Ověřené hodnocení dílny na Google Mapách od řidičů a mechaniků z Prahy a okolí. Všechny recenze si můžete prohlédnout přímo na našem Google profilu.
-            p
-          div
+          <div class="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-stretch gap-3 shrink-0">
+            <a id="google-all-reviews-btn" href="https://www.google.com/maps/search/?api=1&query=Opravy+hlav+Pohl+Horn%C3%AD+Jir%C4%8Dany" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-signal hover:bg-signalHover text-white text-sm font-bold transition-colors shadow-xs">
+              <span>Zobrazit recenze na Google Mapách ↗</span>
+            </a>
 
-          div class=flex flex-col smflex-row lgflex-col items-stretch smitems-center lgitems-stretch gap-3 shrink-0
-            a id=google-all-reviews-btn href=httpswww.google.commapssearchapi=1&query=Opravy+hlav+Pohl+Horn%C3%AD+Jir%C4%8Dany target=_blank rel=noopener noreferrer class=inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-signal hoverbg-signalHover text-white text-sm font-bold transition-colors shadow-xs
-              spanZobrazit všechny recenze na Googlu ↗span
-            a
+            <a id="google-add-review-btn" href="https://www.google.com/maps/search/?api=1&query=Opravy+hlav+Pohl+Horn%C3%AD+Jir%C4%8Dany" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-canvas hover:bg-subtle border border-hairline text-sm font-semibold text-ink transition-colors">
+              <span>Napsat hodnocení ↗</span>
+            </a>
+          </div>
+        </div>
 
-            a id=google-add-review-btn href=httpswww.google.commapssearchapi=1&query=Opravy+hlav+Pohl+Horn%C3%AD+Jir%C4%8Dany target=_blank rel=noopener noreferrer class=inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-canvas hoverbg-subtle border border-hairline text-sm font-semibold text-ink transition-colors
-              spanNapsat hodnocení ↗span
-            a
-          div
-        div
+        <!-- Dynamický kontejner pro budoucí vložení doslovných citací do SITE_CONFIG.googleReviews -->
+        <div id="reviews-grid" class="hidden grid-cols-1 md:grid-cols-3 gap-6 mt-8"></div>
+      </div>
+    </section>
 
-        !-- Volitelný kontejner pro ručně vložené citace v SITE_CONFIG.googleReviews --
-        div id=reviews-grid class=hidden grid-cols-1 mdgrid-cols-3 gap-6 mt-8div
-      div
-    section
+    <!-- =====================================================================
+         8. KONTAKT A FUNKČNÍ RYCHLÁ POPTÁVKA
+         ===================================================================== -->
+    <section id="kontakt" class="py-16 sm:py-24 bg-surface">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <!-- Levý sloupec (5/12): Dílna Opravy hlav Gazda -->
+          <div class="lg:col-span-5 space-y-5">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-2">Kde nás najdete</span>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-ink mb-4">Kontakt a předání</h2>
+              <p class="text-sm text-steel leading-relaxed">
+                Zakázky přijímáme osobně na dílně <strong class="text-ink">Opravy hlav Gazda</strong> (<span class="font-mono text-ink">dejmihlavu.cz</span>). Před cestou prosím vždy předem zavolejte.
+              </p>
+            </div>
 
-    !-- =====================================================================
-         8. SEKCE KONTAKT & PLNĚ FUNKČNÍ RYCHLÁ POPTÁVKA
-         ===================================================================== --
-    section id=kontakt class=py-16 smpy-24 bg-surface
-      div class=max-w-6xl mx-auto px-4 smpx-6
-        div class=grid grid-cols-1 lggrid-cols-12 gap-10
-          !-- Levý sloupec (512) Dílna Opravy hlav Gazda --
-          div class=lgcol-span-5 space-y-5
-            div
-              span class=font-mono text-xs uppercase tracking-wider text-signal font-semibold block mb-2Kde nás najdetespan
-              h2 class=font-display text-3xl smtext-4xl font-bold tracking-tight text-ink mb-4Kontakt a předáníh2
-              p class=text-sm text-steel leading-relaxed
-                Zakázky přijímáme osobně na dílně strong class=text-inkOpravy hlav Gazdastrong (span class=font-mono text-inkdejmihlavu.czspan). Před příjezdem prosím vždy předem zavolejte.
-              p
-            div
-
-            !-- Telefon --
-            div class=p-5 rounded-2xl bg-canvas border border-hairline
-              div class=font-mono text-xs text-muted uppercase mb-1Telefon na dílnudiv
-              a href=tel+420608308253 class=font-mono text-3xl font-bold text-signal hovertext-signalHover transition-colors block
+            <!-- Telefon -->
+            <div class="p-5 rounded-2xl bg-canvas border border-hairline">
+              <div class="font-mono text-xs text-muted uppercase mb-1">Telefon na dílnu</div>
+              <a href="tel:+420608308253" class="font-mono text-3xl font-bold text-signal hover:text-signalHover transition-colors block">
                 +420 608 308 253
-              a
-            div
+              </a>
+            </div>
 
-            !-- Adresa a navigace --
-            div class=p-5 rounded-2xl bg-canvas border border-hairline space-y-3
-              div class=font-mono text-xs text-muted uppercaseDílna a lokalitadiv
-              div class=font-display font-bold text-lg text-ink
-                Opravy hlav Gazda span class=font-mono text-xs font-normal text-muted• dejmihlavu.czspan
-              div
-              div class=text-sm font-semibold text-inkHorní Jirčany, 252 42 Jesenice (Praha-západ)div
-              div class=text-xs text-steel5 min od Jesenice a exitu 3 z Pražského okruhu (D0)div
+            <!-- Adresa, otevírací doba a navigace -->
+            <div class="p-5 rounded-2xl bg-canvas border border-hairline space-y-3">
+              <div class="font-mono text-xs text-muted uppercase">Dílna a lokalita</div>
+              <div class="font-display font-bold text-lg text-ink">
+                Opravy hlav Gazda <span class="font-mono text-xs font-normal text-muted">• dejmihlavu.cz</span>
+              </div>
+              <div class="text-sm font-semibold text-ink">Horní Jirčany, 252 42 Jesenice (Praha-západ)</div>
+              <div class="text-xs text-steel">5 min od Jesenice a exitu 3 z D0</div>
 
-              div class=pt-2 border-t border-hairline text-xs font-mono text-ink
-                span class=text-mutedPředání zakázekspan Po telefonické domluvě
-              div
+              <div class="pt-2 border-t border-hairline text-xs font-mono text-ink">
+                <span class="text-muted">Otevírací doba:</span> Po–Pá 8:00–16:00 (předání po tel. domluvě)
+              </div>
 
-              div class=flex flex-wrap gap-3 pt-2
-                a id=nav-mapy-cz href=httpsmapy.czzakladniq=Horn%C3%AD%20Jir%C4%8Dany%2C%20252%2042%20Jesenice target=_blank rel=noopener noreferrer class=inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface hoverborder-signal60 border border-hairline text-xs font-mono font-bold text-ink transition-colors
-                  spanMapy.czspan
-                  span class=text-signal↗span
-                a
-                a id=nav-google-maps href=httpswww.google.commapssearchapi=1&query=Opravy+hlav+Pohl+Horn%C3%AD+Jir%C4%8Dany target=_blank rel=noopener noreferrer class=inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface hoverborder-signal60 border border-hairline text-xs font-mono font-bold text-ink transition-colors
-                  spanGoogle Mapsspan
-                  span class=text-signal↗span
-                a
-              div
-            div
-          div
+              <div class="flex flex-wrap gap-3 pt-2">
+                <a id="nav-google-maps" href="https://www.google.com/maps/search/?api=1&query=Opravy+hlav+Pohl+Horn%C3%AD+Jir%C4%8Dany" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface hover:border-signal/60 border border-hairline text-xs font-mono font-bold text-ink transition-colors">
+                  <span>Google Maps</span>
+                  <span class="text-signal">↗</span>
+                </a>
+                <a id="nav-mapy-cz" href="https://mapy.cz/zakladni?q=Horn%C3%AD%20Jir%C4%8Dany%2C%20252%2042%20Jesenice" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface hover:border-signal/60 border border-hairline text-xs font-mono font-bold text-ink transition-colors">
+                  <span>Mapy.cz</span>
+                  <span class="text-signal">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
 
-          !-- Pravý sloupec (712) Okamžitě funkční Rychlá poptávka --
-          div class=lgcol-span-7
-            div class=bg-canvas border border-hairline rounded-2xl p-6 smp-8
-              h3 class=font-display text-2xl font-bold text-ink mb-1Rychlá poptávkah3
-              p class=text-sm text-steel mb-6
-                Vyplňte údaje nebo vyberte úkony — poptávku odešlete jedním kliknutím přes SMS, WhatsApp nebo e-mail přímo na dílnu.
-              p
+          <!-- Pravý sloupec (7/12): Funkční Rychlá poptávka -->
+          <div class="lg:col-span-7">
+            <div class="bg-canvas border border-hairline rounded-2xl p-6 sm:p-8">
+              <h3 class="font-display text-2xl font-bold text-ink mb-1">Rychlá poptávka</h3>
+              <p class="text-sm text-steel mb-6">
+                Vyberte požadované úkony, doplňte typ motoru a telefon — po odeslání se sestaví přehledná zpráva k okamžitému odeslání přes SMS, WhatsApp nebo e-mail.
+              </p>
 
-              form id=inquiry-form class=space-y-5 novalidate
-                div class=grid grid-cols-1 smgrid-cols-2 gap-4
-                  div
-                    label for=inq-name class=block font-mono text-xs text-steel uppercase mb-1.5Jménolabel
-                    input type=text id=inq-name name=name placeholder=Jan Novák class=w-full px-4 py-3 rounded-xl bg-surface border border-hairline text-sm text-ink placeholder-slate-400 focusoutline-none focusborder-signal transition-colors 
-                  div
-                  div
-                    label for=inq-phone class=block font-mono text-xs text-steel uppercase mb-1.5Telefon label
-                    input type=tel id=inq-phone name=phone required placeholder=777 000 000 class=w-full px-4 py-3 rounded-xl bg-surface border border-hairline text-sm font-mono text-ink placeholder-slate-400 focusoutline-none focusborder-signal transition-colors 
-                    p id=err-phone class=hidden font-mono text-[11px] text-red-600 mt-1Zadejte prosím váš telefon pro zpětné zavolání.p
-                  div
-                div
+              <form id="inquiry-form" class="space-y-5" novalidate>
+                <!-- Klikací štítky úkonů -->
+                <div>
+                  <span class="block font-mono text-xs text-steel uppercase mb-2">Požadované úkony</span>
+                  <div id="task-chips" class="flex flex-wrap gap-2">
+                    <button type="button" data-task="Tlakování" class="task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hover:border-slate-300 transition-colors cursor-pointer">Tlakování</button>
+                    <button type="button" data-task="Rovnání" class="task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hover:border-slate-300 transition-colors cursor-pointer">Rovnání</button>
+                    <button type="button" data-task="Mytí" class="task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hover:border-slate-300 transition-colors cursor-pointer">Mytí</button>
+                    <button type="button" data-task="Svařování" class="task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hover:border-slate-300 transition-colors cursor-pointer">Svařování</button>
+                    <button type="button" data-task="Sedla a ventily" class="task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hover:border-slate-300 transition-colors cursor-pointer">Sedla a ventily</button>
+                    <button type="button" data-task="Výměna vodítek" class="task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hover:border-slate-300 transition-colors cursor-pointer">Výměna vodítek</button>
+                    <button type="button" data-task="Zalomená žhavička" class="task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hover:border-slate-300 transition-colors cursor-pointer">Zalomená žhavička</button>
+                    <button type="button" data-task="Kompletní repase" class="task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hover:border-slate-300 transition-colors cursor-pointer">Kompletní repase</button>
+                  </div>
+                </div>
 
-                div
-                  label for=inq-engine class=block font-mono text-xs text-steel uppercase mb-1.5Typ auta  motoru label
-                  input type=text id=inq-engine name=engine required placeholder=Např. Škoda 2.0 TDI BKD, BMW M54... class=w-full px-4 py-3 rounded-xl bg-surface border border-hairline text-sm text-ink placeholder-slate-400 focusoutline-none focusborder-signal transition-colors 
-                  p id=err-engine class=hidden font-mono text-[11px] text-red-600 mt-1Zadejte prosím typ auta nebo kód motoru.p
-                div
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="inq-engine" class="block font-mono text-xs text-steel uppercase mb-1.5">Typ auta / motoru *</label>
+                    <input type="text" id="inq-engine" name="engine" required placeholder="Např. VW 1.9 TDI, BMW M54..." class="w-full px-4 py-3 rounded-xl bg-surface border border-hairline text-sm text-ink placeholder-slate-400 focus:outline-none focus:border-signal transition-colors" />
+                    <p id="err-engine" class="hidden font-mono text-[11px] text-red-600 mt-1">Zadejte prosím typ auta nebo motoru.</p>
+                  </div>
 
-                !-- Klikací štítky úkonů --
-                div
-                  span class=block font-mono text-xs text-steel uppercase mb-2Požadované úkonyspan
-                  div id=task-chips class=flex flex-wrap gap-2
-                    button type=button data-task=Tlakování class=task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hoverborder-slate-300 transition-colors cursor-pointerTlakováníbutton
-                    button type=button data-task=Rovnání class=task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hoverborder-slate-300 transition-colors cursor-pointerRovnáníbutton
-                    button type=button data-task=Svařování class=task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hoverborder-slate-300 transition-colors cursor-pointerSvařováníbutton
-                    button type=button data-task=Sedla a ventily class=task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hoverborder-slate-300 transition-colors cursor-pointerSedla a ventilybutton
-                    button type=button data-task=Výměna vodítek class=task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hoverborder-slate-300 transition-colors cursor-pointerVýměna vodítekbutton
-                    button type=button data-task=Zalomená žhavička class=task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hoverborder-slate-300 transition-colors cursor-pointerZalomená žhavičkabutton
-                    button type=button data-task=Kompletní repase class=task-chip px-3 py-1.5 rounded-lg border border-hairline bg-surface text-xs font-medium text-steel hoverborder-slate-300 transition-colors cursor-pointerKompletní repasebutton
-                  div
-                div
+                  <div>
+                    <label for="inq-phone" class="block font-mono text-xs text-steel uppercase mb-1.5">Váš telefon *</label>
+                    <input type="tel" id="inq-phone" name="phone" required placeholder="777 000 000" class="w-full px-4 py-3 rounded-xl bg-surface border border-hairline text-sm font-mono text-ink placeholder-slate-400 focus:outline-none focus:border-signal transition-colors" />
+                    <p id="err-phone" class="hidden font-mono text-[11px] text-red-600 mt-1">Zadejte prosím telefon pro zpětné zavolání.</p>
+                  </div>
+                </div>
 
-                div
-                  label for=inq-note class=block font-mono text-xs text-steel uppercase mb-1.5Popis  vybrané úkony z kalkulačkylabel
-                  textarea id=inq-note name=note rows=3 placeholder=Upřesněte rozsah prací nebo preferovaný termín předání... class=w-full px-4 py-3 rounded-xl bg-surface border border-hairline text-sm text-ink placeholder-slate-400 focusoutline-none focusborder-signal transition-colorstextarea
-                div
+                <div>
+                  <label for="inq-note" class="block font-mono text-xs text-steel uppercase mb-1.5">Popis problému / poznámka</label>
+                  <textarea id="inq-note" name="note" rows="3" placeholder="Popište závadu, počet zalomených žhaviček nebo preferovaný termín předání..." class="w-full px-4 py-3 rounded-xl bg-surface border border-hairline text-sm text-ink placeholder-slate-400 focus:outline-none focus:border-signal transition-colors"></textarea>
+                </div>
 
-                div class=pt-1 flex flex-col smflex-row smitems-center justify-between gap-4
-                  button type=submit class=inline-flex items-center justify-center gap-2 bg-signal hoverbg-signalHover text-white font-bold px-6 py-3.5 rounded-xl transition-colors shadow-xs cursor-pointer
-                    spanPřipravit a odeslat poptávkuspan
-                    span→span
-                  button
-                  span class=text-xs text-steelNebo volejte rovnou strong class=font-mono text-ink608 308 253strongspan
-                div
-              form
+                <div class="pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <button type="submit" class="inline-flex items-center justify-center gap-2 bg-signal hover:bg-signalHover text-white font-bold px-6 py-3.5 rounded-xl transition-colors shadow-xs cursor-pointer">
+                    <span>Sestavit a odeslat poptávku</span>
+                    <span>→</span>
+                  </button>
+                  <span class="text-xs text-steel">Nebo volejte rovnou: <strong class="font-mono text-ink">608 308 253</strong></span>
+                </div>
+              </form>
 
-              !-- Výsledek po potvrzení formuláře okamžité 1-klik odeslání SMS  WhatsApp  E-mail --
-              div id=inquiry-result class=hidden mt-6 p-5 rounded-2xl bg-surface border border-signal50 space-y-4
-                div class=flex flex-wrap items-center justify-between gap-2
-                  div class=font-mono text-xs font-bold text-emeraldOk uppercase✓ Poptávka připravena k okamžitému odeslánídiv
-                  button type=button id=copy-inquiry-btn class=font-mono text-[11px] font-bold text-steel hovertext-ink underline cursor-pointer
-                    span id=copy-btn-labelZkopírovat textspan
-                  button
-                div
+              <!-- Potvrzení a okamžité odeslání přes SMS, WhatsApp nebo e-mail -->
+              <div id="inquiry-result" class="hidden mt-6 p-5 rounded-2xl bg-surface border border-signal/50 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="font-mono text-xs font-bold text-emeraldOk uppercase">✓ Poptávka sestavena — vyberte způsob odeslání</div>
+                  <button type="button" id="copy-inquiry-btn" class="font-mono text-[11px] font-bold text-steel hover:text-ink underline cursor-pointer">
+                    <span id="copy-btn-label">Zkopírovat text</span>
+                  </button>
+                </div>
 
-                pre id=inquiry-preview class=p-3.5 rounded-xl bg-canvas border border-hairline font-mono text-xs text-ink whitespace-pre-wrap leading-relaxedpre
+                <pre id="inquiry-preview" class="p-3.5 rounded-xl bg-canvas border border-hairline font-mono text-xs text-ink whitespace-pre-wrap leading-relaxed"></pre>
 
-                div class=grid grid-cols-1 smgrid-cols-3 gap-2.5
-                  a id=send-sms-btn href=sms+420608308253 class=inline-flex items-center justify-center gap-2 bg-signal hoverbg-signalHover text-white font-bold text-xs px-4 py-3 rounded-xl transition-colors text-center
-                    spanOdeslat SMS (608 308 253)span
-                  a
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                  <a id="send-sms-btn" href="sms:+420608308253" class="inline-flex items-center justify-center gap-2 bg-signal hover:bg-signalHover text-white font-bold text-xs px-4 py-3 rounded-xl transition-colors text-center">
+                    <span>Odeslat přes SMS</span>
+                  </a>
 
-                  a id=send-wa-btn href=httpswa.me420608308253 target=_blank rel=noopener noreferrer class=inline-flex items-center justify-center gap-2 bg-emeraldOk hoveropacity-90 text-white font-bold text-xs px-4 py-3 rounded-xl transition-opacity text-center
-                    spanOdeslat přes WhatsAppspan
-                  a
+                  <a id="send-wa-btn" href="https://wa.me/420608308253" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-emeraldOk hover:opacity-90 text-white font-bold text-xs px-4 py-3 rounded-xl transition-opacity text-center">
+                    <span>Odeslat přes WhatsApp</span>
+                  </a>
 
-                  a id=send-mail-btn href=mailtoinfo@dejmihlavu.cz class=inline-flex items-center justify-center gap-2 bg-canvas hoverbg-subtle border border-hairline text-ink font-bold text-xs px-4 py-3 rounded-xl transition-colors text-center
-                    spanOdeslat e-mailemspan
-                  a
-                div
-              div
-            div
-          div
-        div
-      div
-    section
-  main
+                  <a id="send-mail-btn" href="mailto:info@dejmihlavu.cz" class="inline-flex items-center justify-center gap-2 bg-canvas hover:bg-subtle border border-hairline text-ink font-bold text-xs px-4 py-3 rounded-xl transition-colors text-center">
+                    <span>Odeslat e-mailem</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-  !-- =====================================================================
+  <!-- =====================================================================
        9. PATIČKA
-       ===================================================================== --
-  footer class=border-t border-hairline bg-canvas py-8
-    div class=max-w-6xl mx-auto px-4 smpx-6 flex flex-col smflex-row items-center justify-between gap-4 text-xs text-steel
-      div class=flex flex-wrap items-center justify-center smjustify-start gap-2
-        a href=# class=font-display font-bold text-sm text-inkdejmihlavuspan class=text-signal.czspana
-        span—span
-        span class=font-semibold text-inkOpravy hlav Gazdaspan
-        span•span
-        spanHorní Jirčanyspan
-      div
-      div class=flex items-center gap-4 font-mono
-        a href=tel+420608308253 class=text-signal font-bold hoverunderline+420 608 308 253a
-      div
-    div
-  footer
+       ===================================================================== -->
+  <footer class="border-t border-hairline bg-canvas py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-steel">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+        <a href="#" class="font-display font-bold text-sm text-ink">dejmihlavu<span class="text-signal">.cz</span></a>
+        <span>—</span>
+        <span class="font-semibold text-ink">Opravy hlav Gazda</span>
+        <span>•</span>
+        <span>Horní Jirčany, 252 42 Jesenice (Praha-západ)</span>
+      </div>
+      <div class="flex items-center gap-4 font-mono">
+        <a href="tel:+420608308253" class="text-signal font-bold hover:underline">+420 608 308 253</a>
+      </div>
+    </div>
+  </footer>
 
-  !-- =====================================================================
-       MOBILNÍ SPODNÍ LIŠTA (Zavolat + Poptávka)
-       ===================================================================== --
-  div class=fixed bottom-0 inset-x-0 z-50 mdhidden bg-surface95 backdrop-blur-md border-t border-hairline p-3
-    div class=grid grid-cols-3 gap-2.5
-      a href=tel+420608308253 class=col-span-2 flex items-center justify-center gap-2 bg-signal activebg-signalHover text-white font-bold py-3.5 rounded-xl shadow-xs text-sm
-        svg class=w-4 h-4 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=2.2
-          path stroke-linecap=round stroke-linejoin=round d=M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z 
-        svg
-        spanZavolat span class=font-mono608 308 253spanspan
-      a
-      a href=#kontakt class=col-span-1 flex items-center justify-center bg-canvas activebg-subtle border border-hairline text-ink font-bold py-3.5 rounded-xl text-sm
-        spanPoptávkaspan
-      a
-    div
-  div
+  <!-- =====================================================================
+       MOBILNÍ STICKY SPODNÍ LIŠTA PRO RYCHLÉ ZAVOLÁNÍ
+       ===================================================================== -->
+  <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-surface/95 backdrop-blur-md border-t border-hairline p-3">
+    <div class="grid grid-cols-3 gap-2.5">
+      <a href="tel:+420608308253" class="col-span-2 flex items-center justify-center gap-2 bg-signal active:bg-signalHover text-white font-bold py-3.5 rounded-xl shadow-xs text-sm">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        <span>Zavolat: <span class="font-mono">608 308 253</span></span>
+      </a>
+      <a href="#kontakt" class="col-span-1 flex items-center justify-center bg-canvas active:bg-subtle border border-hairline text-ink font-bold py-3.5 rounded-xl text-sm">
+        <span>Poptávka</span>
+      </a>
+    </div>
+  </div>
 
-  !-- =====================================================================
-       JAVASCRIPT RENDEROVÁNÍ Z SITE_CONFIG, KALKULAČKA & RYCHLÁ POPTÁVKA
-       ===================================================================== --
-  script
-    document.addEventListener('DOMContentLoaded', () = {
-       1. Renderování 7 karet služeb
+  <!-- =====================================================================
+       JAVASCRIPT: RENDEROVÁNÍ Z SITE_CONFIG, KALKULAČKA & RYCHLÁ POPTÁVKA
+       ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Renderování 7 karet služeb
       const servicesGrid = document.getElementById('services-grid');
       if (servicesGrid && SITE_CONFIG.services) {
-        servicesGrid.innerHTML = SITE_CONFIG.services.map((item) = `
-          div class=p-6 rounded-2xl bg-surface border border-hairline hoverborder-slate-300 transition-colors flex flex-col justify-between
-            div
-              div class=flex items-center justify-between gap-3 mb-4
-                div class=inline-flex items-center gap-2.5
-                  span class=w-9 h-9 rounded-lg bg-canvas text-ink border border-hairline flex items-center justify-center
+        servicesGrid.innerHTML = SITE_CONFIG.services.map((item) => `
+          <div class="p-6 rounded-2xl bg-surface border border-hairline hover:border-slate-300 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <div class="inline-flex items-center gap-2.5">
+                  <span class="w-9 h-9 rounded-lg bg-canvas text-ink border border-hairline flex items-center justify-center">
                     ${item.icon}
-                  span
-                  span class=font-mono text-xs text-muted${item.code}span
-                div
-                span class=font-mono text-sm font-bold text-signal${item.price}span
-              div
-              h3 class=font-display font-bold text-xl text-ink mb-2${item.name}h3
-              p class=text-sm text-steel leading-relaxed${item.desc}p
-            div
-          div
+                  </span>
+                  <span class="font-mono text-xs text-muted">${item.code}</span>
+                </div>
+                <span class="font-mono text-sm font-bold text-signal">${item.price}</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-ink mb-2">${item.name}</h3>
+              <p class="text-sm text-steel leading-relaxed">${item.desc}</p>
+            </div>
+          </div>
         `).join('');
       }
 
-       2. Renderování tabulky kompletního ceníku
+      // 2. Renderování tabulky přehledného ceníku
       const priceRows = document.getElementById('price-table-rows');
       if (priceRows && SITE_CONFIG.priceList) {
-        priceRows.innerHTML = SITE_CONFIG.priceList.map((row) = `
-          div class=px-6 py-3.5 flex items-center justify-between gap-4 hoverbg-surface transition-colors
-            span class=text-sm font-medium text-ink${row.name}span
-            span class=font-mono text-sm font-bold text-ink shrink-0${row.price}span
-          div
+        priceRows.innerHTML = SITE_CONFIG.priceList.map((row) => `
+          <div class="px-6 py-3.5 flex items-center justify-between gap-4 hover:bg-surface transition-colors">
+            <span class="text-sm font-medium text-ink">${row.name}</span>
+            <span class="font-mono text-sm font-bold text-ink shrink-0">${row.price}</span>
+          </div>
         `).join('');
       }
 
-       3. Renderování ručně vložených recenzí, pouze pokud v SITE_CONFIG.googleReviews nějaké jsou
+      // 3. Dynamické vykreslení recenzí z SITE_CONFIG.googleReviews (pouze pokud jsou doplněny)
       const reviewsGrid = document.getElementById('reviews-grid');
-      if (reviewsGrid && Array.isArray(SITE_CONFIG.googleReviews) && SITE_CONFIG.googleReviews.length  0) {
+      if (reviewsGrid && Array.isArray(SITE_CONFIG.googleReviews) && SITE_CONFIG.googleReviews.length > 0) {
         reviewsGrid.classList.remove('hidden');
         reviewsGrid.classList.add('grid');
-        reviewsGrid.innerHTML = SITE_CONFIG.googleReviews.map((review) = `
-          div class=p-6 rounded-2xl bg-surface border border-hairline flex flex-col justify-between
-            div
-              div class=flex items-center justify-between gap-2 mb-4
-                div class=flex items-center gap-0.5 text-amber-400 text-sm
-                  span★spanspan★spanspan★spanspan★spanspan★span
-                div
-                span class=font-mono text-[11px] text-mutedGooglespan
-              div
-              p class=text-sm text-steel leading-relaxed mb-5„${review.text}“p
-            div
-            div class=pt-4 border-t border-hairline flex items-center justify-between text-xs
-              span class=font-bold text-ink${review.author}span
-              span class=font-mono text-[11px] text-muted${review.time  ''}span
-            div
-          div
+        reviewsGrid.innerHTML = SITE_CONFIG.googleReviews.map((review) => `
+          <div class="p-6 rounded-2xl bg-surface border border-hairline flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="flex items-center gap-0.5 text-amber-400 text-sm">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <span class="font-mono text-[11px] text-muted">Google</span>
+              </div>
+              <p class="text-sm text-steel leading-relaxed mb-5">„${review.text}“</p>
+            </div>
+            <div class="pt-4 border-t border-hairline flex items-center justify-between text-xs">
+              <span class="font-bold text-ink">${review.author}</span>
+              <span class="font-mono text-[11px] text-muted">${review.time || ''}</span>
+            </div>
+          </div>
         `).join('');
       }
 
-       4. Propis odkazů z SITE_CONFIG
-      ['google-all-reviews-btn', 'google-add-review-btn', 'nav-google-maps'].forEach((id) = {
+      // 4. Propis odkazů z SITE_CONFIG
+      ['google-all-reviews-btn', 'google-add-review-btn', 'nav-google-maps'].forEach((id) => {
         const el = document.getElementById(id);
         if (el) el.href = SITE_CONFIG.googleProfileUrl;
       });
       const mapyEl = document.getElementById('nav-mapy-cz');
       if (mapyEl) mapyEl.href = SITE_CONFIG.mapyCzUrl;
 
-       5. Interaktivní kalkulačka (výchozí 16V + 0–6 žhaviček)
+      // 5. Interaktivní kalkulačka odhadu (8V, 12V, 16V, 24V + 0–6 žhaviček)
       let currentValves = 16;
       let glowPlugCount = 0;
 
@@ -910,14 +898,14 @@ body class=bg-canvas text-ink font-sans antialiased selectionbg-signal selection
         let maxTotal = 0;
         const selectedLabels = [];
 
-        calcInputs.forEach((input) = {
+        calcInputs.forEach((input) => {
           if (input.checked) {
-            const min = Number(input.dataset.min  0);
-            const max = Number(input.dataset.max  0);
-            const label = input.dataset.label  '';
+            const min = Number(input.dataset.min || 0);
+            const max = Number(input.dataset.max || 0);
+            const label = input.dataset.label || '';
             if (input.dataset.mode === 'valve') {
-              minTotal += min  currentValves;
-              maxTotal += max  currentValves;
+              minTotal += min * currentValves;
+              maxTotal += max * currentValves;
               selectedLabels.push(`${label} (${currentValves}V)`);
             } else {
               minTotal += min;
@@ -927,15 +915,15 @@ body class=bg-canvas text-ink font-sans antialiased selectionbg-signal selection
           }
         });
 
-        if (glowPlugCount  0) {
-          minTotal += glowPlugCount  1000;
-          maxTotal += glowPlugCount  1500;
+        if (glowPlugCount > 0) {
+          minTotal += glowPlugCount * 1000;
+          maxTotal += glowPlugCount * 1500;
           selectedLabels.push(`Zalomené žhavičky (${glowPlugCount} ks)`);
         }
 
         const priceText = minTotal === maxTotal
-           `${minTotal.toLocaleString('cs-CZ')} Kč`
-           `${minTotal.toLocaleString('cs-CZ')} – ${maxTotal.toLocaleString('cs-CZ')} Kč`;
+          ? `${minTotal.toLocaleString('cs-CZ')} Kč`
+          : `${minTotal.toLocaleString('cs-CZ')} – ${maxTotal.toLocaleString('cs-CZ')} Kč`;
 
         return { minTotal, maxTotal, priceText, selectedLabels };
       }
@@ -945,31 +933,31 @@ body class=bg-canvas text-ink font-sans antialiased selectionbg-signal selection
         resultEl.textContent = priceText;
       }
 
-      valveBtns.forEach((btn) = {
-        btn.addEventListener('click', () = {
+      valveBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
           currentValves = Number(btn.dataset.valves);
-          valveBtns.forEach((b) = {
+          valveBtns.forEach((b) => {
             b.classList.remove('bg-signal', 'text-white');
             b.classList.add('text-steel');
           });
           btn.classList.add('bg-signal', 'text-white');
           btn.classList.remove('text-steel');
 
-          valveLbls.forEach((lbl) = (lbl.textContent = currentValves));
+          valveLbls.forEach((lbl) => (lbl.textContent = currentValves));
           recalculate();
         });
       });
 
       if (glowMinus && glowPlus && glowCountEl) {
-        glowMinus.addEventListener('click', () = {
-          if (glowPlugCount  0) {
+        glowMinus.addEventListener('click', () => {
+          if (glowPlugCount > 0) {
             glowPlugCount--;
             glowCountEl.textContent = `${glowPlugCount} ks`;
             recalculate();
           }
         });
-        glowPlus.addEventListener('click', () = {
-          if (glowPlugCount  6) {
+        glowPlus.addEventListener('click', () => {
+          if (glowPlugCount < 6) {
             glowPlugCount++;
             glowCountEl.textContent = `${glowPlugCount} ks`;
             recalculate();
@@ -977,51 +965,53 @@ body class=bg-canvas text-ink font-sans antialiased selectionbg-signal selection
         });
       }
 
-      calcInputs.forEach((cb) = cb.addEventListener('change', recalculate));
+      calcInputs.forEach((cb) => cb.addEventListener('change', recalculate));
       recalculate();
 
-       Přenos kalkulace do formuláře Rychlá poptávka
+      // Přenos výpočtu z kalkulačky do formuláře Rychlá poptávka
       if (transferBtn) {
-        transferBtn.addEventListener('click', () = {
+        transferBtn.addEventListener('click', () => {
           const { priceText, selectedLabels } = getCalculationSummary();
           const noteField = document.getElementById('inq-note');
           const contactSection = document.getElementById('kontakt');
 
           const chipMap = {
-            'Tlakování hlavy' 'Tlakování',
-            'Rovnání na magnetce' 'Rovnání',
-            'Výměna vodítek' 'Výměna vodítek'
+            'Tlakování hlavy': 'Tlakování',
+            'Rovnání hlavy': 'Rovnání',
+            'Mytí hlavy': 'Mytí',
+            'Výměna vodítek': 'Výměna vodítek'
           };
-          document.querySelectorAll('.task-chip').forEach((chip) = {
+
+          document.querySelectorAll('.task-chip').forEach((chip) => {
             const taskName = chip.dataset.task;
             const shouldActivate =
-              selectedLabels.some((l) = chipMap[l] === taskName) 
-              (taskName === 'Sedla a ventily' && selectedLabels.some((l) = l.includes('sedel')  l.includes('ventilů'))) 
-              (taskName === 'Zalomená žhavička' && glowPlugCount  0);
+              selectedLabels.some((l) => chipMap[l] === taskName) ||
+              (taskName === 'Sedla a ventily' && selectedLabels.some((l) => l.includes('sedel') || l.includes('ventilů'))) ||
+              (taskName === 'Zalomená žhavička' && glowPlugCount > 0);
             if (shouldActivate) chip.classList.add('active');
           });
 
-          const itemsList = selectedLabels.length  0  selectedLabels.join(', ')  'Dle domluvy';
-          noteField.value = `Kalkulace (${currentValves}V) ${itemsList}. Orientační cena ${priceText}.`;
+          const itemsList = selectedLabels.length > 0 ? selectedLabels.join(', ') : 'Dle domluvy';
+          noteField.value = `Kalkulace (${currentValves}V): ${itemsList}. Orientační odhad: ${priceText}.`;
 
           if (contactSection) {
-            contactSection.scrollIntoView({ behavior 'smooth' });
+            contactSection.scrollIntoView({ behavior: 'smooth' });
           }
-          setTimeout(() = {
+          setTimeout(() => {
             const engineInput = document.getElementById('inq-engine');
             if (engineInput) engineInput.focus();
           }, 450);
         });
       }
 
-       6. Klikací štítky úkonů ve formuláři
-      document.querySelectorAll('.task-chip').forEach((chip) = {
-        chip.addEventListener('click', () = {
+      // 6. Klikací štítky úkonů ve formuláři
+      document.querySelectorAll('.task-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
           chip.classList.toggle('active');
         });
       });
 
-       7. Kopírování textu do schránky
+      // 7. Pomocná funkce pro kopírování do schránky
       function copyToClipboard(text) {
         const temp = document.createElement('textarea');
         temp.value = text;
@@ -1040,7 +1030,7 @@ body class=bg-canvas text-ink font-sans antialiased selectionbg-signal selection
         return ok;
       }
 
-       8. Okamžitě funkční Rychlá poptávka (SMS + WhatsApp + E-mail + Schránka)
+      // 8. Funkční Rychlá poptávka (SMS, WhatsApp, e-mail + potvrzení)
       const form = document.getElementById('inquiry-form');
       const resultBox = document.getElementById('inquiry-result');
       const previewEl = document.getElementById('inquiry-preview');
@@ -1053,10 +1043,9 @@ body class=bg-canvas text-ink font-sans antialiased selectionbg-signal selection
       let lastMessageText = '';
 
       if (form) {
-        form.addEventListener('submit', (e) = {
+        form.addEventListener('submit', (e) => {
           e.preventDefault();
 
-          const nameInput = document.getElementById('inq-name');
           const phoneInput = document.getElementById('inq-phone');
           const engineInput = document.getElementById('inq-engine');
           const noteInput = document.getElementById('inq-note');
@@ -1066,19 +1055,9 @@ body class=bg-canvas text-ink font-sans antialiased selectionbg-signal selection
 
           const phoneVal = phoneInput.value.trim();
           const engineVal = engineInput.value.trim();
-          const nameVal = nameInput.value.trim();
           const noteVal = noteInput.value.trim();
 
           let valid = true;
-          if (phoneVal.length  6) {
-            errPhone.classList.remove('hidden');
-            phoneInput.classList.add('border-red-500');
-            valid = false;
-          } else {
-            errPhone.classList.add('hidden');
-            phoneInput.classList.remove('border-red-500');
-          }
-
           if (!engineVal) {
             errEngine.classList.remove('hidden');
             engineInput.classList.add('border-red-500');
@@ -1088,50 +1067,58 @@ body class=bg-canvas text-ink font-sans antialiased selectionbg-signal selection
             engineInput.classList.remove('border-red-500');
           }
 
+          if (phoneVal.length < 6) {
+            errPhone.classList.remove('hidden');
+            phoneInput.classList.add('border-red-500');
+            valid = false;
+          } else {
+            errPhone.classList.add('hidden');
+            phoneInput.classList.remove('border-red-500');
+          }
+
           if (!valid) return;
 
-          const activeTasks = Array.from(document.querySelectorAll('.task-chip.active')).map((el) = el.dataset.task);
+          const activeTasks = Array.from(document.querySelectorAll('.task-chip.active')).map((el) => el.dataset.task);
 
           const lines = [
             `Poptávka z webu dejmihlavu.cz`,
-            nameVal  `Jméno ${nameVal}`  null,
-            `Telefon ${phoneVal}`,
-            `Auto  motor ${engineVal}`,
-            activeTasks.length  0  `Úkony ${activeTasks.join(', ')}`  null,
-            noteVal  `Poznámka ${noteVal}`  null
+            `Auto / motor: ${engineVal}`,
+            `Telefon: ${phoneVal}`,
+            activeTasks.length > 0 ? `Úkony: ${activeTasks.join(', ')}` : null,
+            noteVal ? `Popis: ${noteVal}` : null
           ].filter(Boolean);
 
-          lastMessageText = lines.join('n');
+          lastMessageText = lines.join('\n');
           const encodedMsg = encodeURIComponent(lastMessageText);
           const encodedSubject = encodeURIComponent(`Poptávka opravy hlavy — ${engineVal}`);
 
-          smsBtn.href = `${SITE_CONFIG.smsBase}body=${encodedMsg}`;
-          waBtn.href = `${SITE_CONFIG.whatsappBase}text=${encodedMsg}`;
-          mailBtn.href = `mailto${SITE_CONFIG.email}subject=${encodedSubject}&body=${encodedMsg}`;
+          smsBtn.href = `${SITE_CONFIG.smsBase}?body=${encodedMsg}`;
+          waBtn.href = `${SITE_CONFIG.whatsappBase}?text=${encodedMsg}`;
+          mailBtn.href = `mailto:${SITE_CONFIG.email}?subject=${encodedSubject}&body=${encodedMsg}`;
           previewEl.textContent = lastMessageText;
 
           copyToClipboard(lastMessageText);
           copyBtnLabel.textContent = 'Zkopírováno ✓';
-          setTimeout(() = {
+          setTimeout(() => {
             copyBtnLabel.textContent = 'Zkopírovat text';
           }, 2500);
 
           resultBox.classList.remove('hidden');
-          resultBox.scrollIntoView({ behavior 'smooth', block 'nearest' });
+          resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         });
       }
 
       if (copyBtn) {
-        copyBtn.addEventListener('click', () = {
+        copyBtn.addEventListener('click', () => {
           if (!lastMessageText) return;
           copyToClipboard(lastMessageText);
           copyBtnLabel.textContent = 'Zkopírováno ✓';
-          setTimeout(() = {
+          setTimeout(() => {
             copyBtnLabel.textContent = 'Zkopírovat text';
           }, 2500);
         });
       }
     });
-  script
-body
-html
+  </script>
+</body>
+</html>
