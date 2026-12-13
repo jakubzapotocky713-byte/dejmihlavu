@@ -101,7 +101,7 @@
 <body class="bg-canvas text-ink font-sans antialiased selection:bg-signal selection:text-white pb-20 md:pb-0">
 
   <!-- =====================================================================
-       KONFIGURACE WEBU (snadná úprava údajů, cen, Google odkazů a recenzí)
+       KONFIGURACE WEBU (snadná úprava údajů, fotek dílny, cen a recenzí)
        ===================================================================== -->
   <script>
     const SITE_CONFIG = {
@@ -121,6 +121,38 @@
       googleReviewCount: "33",
       mapyCzUrl: "https://mapy.cz/zakladni?q=Houbov%C3%A1%20675%2C%20252%2044%20Ps%C3%A1ry",
       navGoogleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Houbov%C3%A1+675%2C+252+44+Ps%C3%A1ry",
+
+      // 4 FOTKY DÍLNY (jakmile nahraješ další fotku na GitHub, jen doplň její název do image: '')
+      workshopPhotos: [
+        {
+          code: 'Foto 01',
+          title: 'Odvrtávání zalomených žhaviček',
+          desc: 'Odvrtání zalomených svíček a obnova původního závitu.',
+          image: 'imgzhavicky.jpeg',
+          plannedFile: 'imgzhavicky.jpeg'
+        },
+        {
+          code: 'Foto 02',
+          title: 'Magnetická rovinná bruska',
+          desc: 'Přebroušení dosedací plochy hlavy do přesné roviny.',
+          image: '',
+          plannedFile: 'imgmagnetka.jpeg'
+        },
+        {
+          code: 'Foto 03',
+          title: 'Tlaková zkouška hlavy',
+          desc: 'Zkouška těsnosti vodního pláště pod tlakem.',
+          image: '',
+          plannedFile: 'imgtlakovka.jpeg'
+        },
+        {
+          code: 'Foto 04',
+          title: 'Soustružnické práce',
+          desc: 'Přesné soustružení vodítek, pouzder a dílenských přípravků.',
+          image: '',
+          plannedFile: 'imgsoustruh.jpeg'
+        }
+      ],
 
       // 7 karet služeb
       services: [
@@ -341,7 +373,7 @@
     </section>
 
     <!-- =====================================================================
-         5. DÍLNA A VYBAVENÍ (4 čisté placeholdery pro fotky)
+         5. DÍLNA A VYBAVENÍ (1 reálná fotka + 3 předpřipravené sloty)
          ===================================================================== -->
     <section id="dilna" class="py-16 sm:py-24 border-b border-hairline">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
@@ -358,59 +390,7 @@
           </div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <!-- Placeholder 01 -->
-          <div class="rounded-2xl bg-surface border border-hairline overflow-hidden">
-            <div class="aspect-[4/3] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center">
-              <span class="font-mono text-[11px] text-muted uppercase tracking-wider mb-1">Foto 01</span>
-              <span class="font-display font-bold text-sm text-ink">Magnetická rovinná bruska</span>
-              <span class="font-mono text-[11px] text-steel mt-1.5">img/magnetka.jpg</span>
-            </div>
-            <div class="p-4">
-              <h3 class="font-display font-bold text-sm text-ink">Magnetická rovinná bruska</h3>
-              <p class="text-xs text-steel mt-1">Přebroušení dosedací plochy hlavy do přesné roviny.</p>
-            </div>
-          </div>
-
-          <!-- Placeholder 02 -->
-          <div class="rounded-2xl bg-surface border border-hairline overflow-hidden">
-            <div class="aspect-[4/3] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center">
-              <span class="font-mono text-[11px] text-muted uppercase tracking-wider mb-1">Foto 02</span>
-              <span class="font-display font-bold text-sm text-ink">Tlaková zkouška hlavy</span>
-              <span class="font-mono text-[11px] text-steel mt-1.5">img/tlakovka.jpg</span>
-            </div>
-            <div class="p-4">
-              <h3 class="font-display font-bold text-sm text-ink">Tlaková zkouška hlavy</h3>
-              <p class="text-xs text-steel mt-1">Zkouška těsnosti vodního pláště pod tlakem.</p>
-            </div>
-          </div>
-
-          <!-- Placeholder 03 -->
-          <div class="rounded-2xl bg-surface border border-hairline overflow-hidden">
-            <div class="aspect-[4/3] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center">
-              <span class="font-mono text-[11px] text-muted uppercase tracking-wider mb-1">Foto 03</span>
-              <span class="font-display font-bold text-sm text-ink">Soustružnické práce</span>
-              <span class="font-mono text-[11px] text-steel mt-1.5">img/soustruh.jpg</span>
-            </div>
-            <div class="p-4">
-              <h3 class="font-display font-bold text-sm text-ink">Soustružnické práce</h3>
-              <p class="text-xs text-steel mt-1">Přesné soustružení vodítek, pouzder a dílenských přípravků.</p>
-            </div>
-          </div>
-
-          <!-- Placeholder 04 -->
-          <div class="rounded-2xl bg-surface border border-hairline overflow-hidden">
-            <div class="aspect-[4/3] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center">
-              <span class="font-mono text-[11px] text-muted uppercase tracking-wider mb-1">Foto 04</span>
-              <span class="font-display font-bold text-sm text-ink">Vytažení zalomených žhaviček</span>
-              <span class="font-mono text-[11px] text-steel mt-1.5">img/zhavicky.jpg</span>
-            </div>
-            <div class="p-4">
-              <h3 class="font-display font-bold text-sm text-ink">Vytažení zalomených žhaviček</h3>
-              <p class="text-xs text-steel mt-1">Odvrtání zalomených svíček a obnova původního závitu.</p>
-            </div>
-          </div>
-        </div>
+        <div id="workshop-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
       </div>
     </section>
 
@@ -795,6 +775,27 @@
   </footer>
 
   <!-- =====================================================================
+       LIGHTBOX MODAL PRO ZVĚTŠENÍ REÁLNÝCH FOTEK Z DÍLNY
+       ===================================================================== -->
+  <div id="photo-lightbox" class="fixed inset-0 z-50 hidden bg-ink/85 backdrop-blur-xs p-4 sm:p-8 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="relative max-w-3xl w-full bg-surface rounded-2xl border border-hairline overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-hairline bg-canvas">
+        <div>
+          <span id="lightbox-code" class="font-mono text-[11px] text-signal font-bold uppercase block"></span>
+          <h3 id="lightbox-title" class="font-display font-bold text-base text-ink"></h3>
+        </div>
+        <button type="button" id="lightbox-close" class="w-9 h-9 rounded-lg bg-surface hover:bg-subtle border border-hairline font-mono text-lg font-bold text-ink flex items-center justify-center cursor-pointer" aria-label="Zavřít náhled">×</button>
+      </div>
+      <div class="bg-ink flex items-center justify-center max-h-[75vh] overflow-hidden">
+        <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto object-contain" />
+      </div>
+      <div class="px-5 py-3.5 bg-surface border-t border-hairline">
+        <p id="lightbox-desc" class="text-xs sm:text-sm text-steel"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
        MOBILNÍ STICKY SPODNÍ LIŠTA PRO RYCHLÉ ZAVOLÁNÍ
        ===================================================================== -->
   <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-surface/95 backdrop-blur-md border-t border-hairline p-3">
@@ -836,6 +837,95 @@
             </div>
           </div>
         `).join('');
+      }
+
+      // 1b. Renderování 4 slotů dílny (reálné fotky + předpřipravené placeholdery)
+      const workshopGrid = document.getElementById('workshop-grid');
+      const lightbox = document.getElementById('photo-lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCode = document.getElementById('lightbox-code');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxDesc = document.getElementById('lightbox-desc');
+      const lightboxClose = document.getElementById('lightbox-close');
+
+      function openLightbox(photo) {
+        if (!lightbox || !photo.image) return;
+        lightboxImg.src = photo.image;
+        lightboxImg.alt = photo.title;
+        lightboxCode.textContent = photo.code;
+        lightboxTitle.textContent = photo.title;
+        lightboxDesc.textContent = photo.desc;
+        lightbox.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+      }
+
+      function closeLightbox() {
+        if (!lightbox) return;
+        lightbox.classList.add('hidden');
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+      if (lightbox) {
+        lightbox.addEventListener('click', (e) => {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeLightbox();
+      });
+
+      if (workshopGrid && Array.isArray(SITE_CONFIG.workshopPhotos)) {
+        workshopGrid.innerHTML = SITE_CONFIG.workshopPhotos.map((photo, idx) => {
+          const hasPhoto = Boolean(photo.image && photo.image.trim());
+          if (hasPhoto) {
+            return `
+              <div data-photo-idx="${idx}" class="workshop-photo-card group rounded-2xl bg-surface border border-hairline hover:border-signal/60 overflow-hidden transition-colors cursor-pointer">
+                <div class="relative aspect-[4/3] bg-ink border-b border-hairline overflow-hidden">
+                  <img
+                    src="${photo.image}"
+                    alt="${photo.title}"
+                    loading="lazy"
+                    class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
+                    onerror="this.parentElement.innerHTML='<div class=\\'w-full h-full blueprint-light flex flex-col items-center justify-center p-5 text-center\\'><span class=\\'font-mono text-[11px] text-muted uppercase tracking-wider mb-1\\'>${photo.code}</span><span class=\\'font-display font-bold text-sm text-ink\\'>${photo.title}</span><span class=\\'font-mono text-[11px] text-signal mt-1.5\\'>Chybí soubor: ${photo.image}</span></div>'"
+                  />
+                  <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md bg-ink/75 backdrop-blur-xs font-mono text-[10px] font-semibold text-white">
+                    ${photo.code}
+                  </span>
+                  <span class="absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded-md bg-surface/90 font-mono text-[10px] font-bold text-ink opacity-90 group-hover:bg-signal group-hover:text-white transition-colors">
+                    Zvětšit ↗
+                  </span>
+                </div>
+                <div class="p-4">
+                  <h3 class="font-display font-bold text-sm text-ink">${photo.title}</h3>
+                  <p class="text-xs text-steel mt-1">${photo.desc}</p>
+                </div>
+              </div>
+            `;
+          }
+
+          return `
+            <div class="rounded-2xl bg-surface border border-hairline overflow-hidden">
+              <div class="aspect-[4/3] blueprint-light border-b border-hairline flex flex-col items-center justify-center p-5 text-center">
+                <span class="font-mono text-[11px] text-muted uppercase tracking-wider mb-1">${photo.code}</span>
+                <span class="font-display font-bold text-sm text-ink">${photo.title}</span>
+                <span class="font-mono text-[11px] text-steel mt-1.5">${photo.plannedFile}</span>
+              </div>
+              <div class="p-4">
+                <h3 class="font-display font-bold text-sm text-ink">${photo.title}</h3>
+                <p class="text-xs text-steel mt-1">${photo.desc}</p>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        workshopGrid.querySelectorAll('.workshop-photo-card').forEach((card) => {
+          card.addEventListener('click', () => {
+            const idx = Number(card.dataset.photoIdx);
+            const photo = SITE_CONFIG.workshopPhotos[idx];
+            if (photo) openLightbox(photo);
+          });
+        });
       }
 
       // 2. Renderování tabulky přehledného ceníku
@@ -884,6 +974,8 @@
       if (mapyEl) mapyEl.href = SITE_CONFIG.mapyCzUrl;
 
       // 5. Interaktivní kalkulačka (výchozí 16V + 0–6 žhaviček)
+      let currentValves = 16;
+      let glowPlugCount = 0;
 
       const valveBtns = document.querySelectorAll('.valve-btn');
       const calcInputs = document.querySelectorAll('.calc-checkbox');
