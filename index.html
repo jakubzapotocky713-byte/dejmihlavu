@@ -201,13 +201,6 @@
     .service h3 { font-size: 21px; font-weight: 700; }
     .service p { font-size: 15px; color: var(--steel); flex-grow: 1; }
     .service-price { font-family: var(--mono); font-size: 15px; font-weight: 600; color: var(--signal); padding-top: 14px; border-top: 1px dashed var(--line); }
-    .service--wide { background: var(--ink); color: #fff; }
-    .service--wide:hover { background: var(--ink-2); }
-    .service--wide p { color: #B9C0C9; }
-    .service--wide .service-icon { background: transparent; border-color: var(--line-dark); color: #fff; }
-    .service--wide .service-price { border-color: var(--line-dark); }
-    @media (min-width: 1040px) { .service--wide { grid-column: span 3; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 28px; } .service--wide .service-top { margin: 0; gap: 16px; } .service--wide .service-price { border: 0; padding: 0; font-size: 17px; } }
-
     /* ========== POSTUP ========== */
     .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 32px; counter-reset: step; }
     @media (min-width: 640px) { .steps { grid-template-columns: repeat(2, 1fr); } }
@@ -301,7 +294,7 @@
     .calc-total { display: flex; flex-direction: column; gap: 16px; padding: 20px 22px; border-radius: var(--radius); background: var(--ink); color: #fff; }
     @media (min-width: 640px) { .calc-total { flex-direction: row; align-items: center; justify-content: space-between; } }
     .calc-total small { display: block; font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #9AA3AE; margin-bottom: 2px; }
-    .calc-total output { display: block; font-family: var(--display); font-size: clamp(38px, 5vw, 48px); font-weight: 800; line-height: 1; letter-spacing: .01em; }
+    .calc-total output { display: block; font-family: var(--display); font-size: clamp(38px, 5vw, 48px); font-weight: 800; line-height: 1; letter-spacing: .01em; white-space: nowrap; }
 
     .prep { padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
     @media (min-width: 640px) { .prep { padding: 36px; } }
@@ -526,8 +519,18 @@
 
           <article class="service">
             <div class="service-top">
-              <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 4h3v9.5c0 1.8 1.7 3.2 3.5 3.8H7c1.8-.6 3.5-2 3.5-3.8V4z"/><path stroke-linecap="round" d="M5 20h14"/></svg></span>
+              <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="9" rx="7" ry="3"/><path d="M5 9v5c0 1.7 3.1 3 7 3s7-1.3 7-3V9"/><ellipse cx="12" cy="9" rx="3.5" ry="1.4"/><path stroke-linecap="round" d="M4 21h16"/></svg></span>
               <span class="service-code">04</span>
+            </div>
+            <h3>Výroba nového sedla ventilu</h3>
+            <p>Výroba nového ventilového sedla na soustruhu na míru, jeho nalisování do hlavy a obrobení na přesný úhel.</p>
+            <div class="service-price">500 Kč / ks</div>
+          </article>
+
+          <article class="service">
+            <div class="service-top">
+              <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 4h3v9.5c0 1.8 1.7 3.2 3.5 3.8H7c1.8-.6 3.5-2 3.5-3.8V4z"/><path stroke-linecap="round" d="M5 20h14"/></svg></span>
+              <span class="service-code">05</span>
             </div>
             <h3>Broušení a lapování ventilů</h3>
             <p>Přesné přebroušení těsnicích ploch ventilů a jejich zabroušení (lapování) do sedel.</p>
@@ -537,7 +540,7 @@
           <article class="service">
             <div class="service-top">
               <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="6" width="8" height="12" rx="1"/><path stroke-linecap="round" d="M12 2v20M5 10h3M16 10h3M5 14h3M16 14h3"/></svg></span>
-              <span class="service-code">05</span>
+              <span class="service-code">06</span>
             </div>
             <h3>Výměna vodítek ventilů</h3>
             <p>Vylisování opotřebených vodítek, nalisování nových a vystružení na přesnou vůli.</p>
@@ -546,18 +549,28 @@
 
           <article class="service">
             <div class="service-top">
+              <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7h6c3 0 4 2 4 5s1 5 4 5h4"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 11h5c1.5 0 2 1 2 2.5S11 17 13 19"/><path stroke-linecap="round" d="M17 13v8M21 13v8"/></svg></span>
+              <span class="service-code">07</span>
+            </div>
+            <h3>Obrábění spalovacích kanálů</h3>
+            <p>Obrobení a úprava spalovacích kanálů v hlavě pro obnovu správného tvaru, průchodnosti a čistého povrchu.</p>
+            <div class="service-price">1 000 – 1 500 Kč</div>
+          </article>
+
+          <article class="service">
+            <div class="service-top">
               <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 3L6 13h5l-1 8 8-10h-5l0-8z"/></svg></span>
-              <span class="service-code">06</span>
+              <span class="service-code">08</span>
             </div>
             <h3>Svařování prasklých hlav</h3>
             <p>Opravy prasklin mezi ventily, v oblasti předkomůrek nebo vodních kanálů metodou TIG s následným opracováním.</p>
             <div class="service-price">individuálně</div>
           </article>
 
-          <article class="service service--wide">
+          <article class="service">
             <div class="service-top">
               <span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10 3h4v5l-2 2-2-2V3zM12 10v7M9 14l6-1.5M9 17l6-1.5M7 21h10"/></svg></span>
-              <span class="service-code">07</span>
+              <span class="service-code">09</span>
             </div>
             <div>
               <h3>Vytahování a odvrtávání zalomených žhaviček</h3>
@@ -697,6 +710,8 @@
                 <tr><th scope="row">Broušení ventilů</th><td>20 Kč / ks</td></tr>
                 <tr><th scope="row">Lapování ventilů</th><td>130 Kč / ks</td></tr>
                 <tr><th scope="row">Frézování sedla ventilu</th><td>50 Kč / ks</td></tr>
+                <tr><th scope="row">Výroba nového sedla ventilu (soustruh)</th><td>500 Kč / ks</td></tr>
+                <tr><th scope="row">Obrábění spalovacích kanálů</th><td>1 000 – 1 500 Kč</td></tr>
                 <tr><th scope="row">Svařování prasklin</th><td class="wrap-ok">individuálně dle rozsahu</td></tr>
               </tbody>
             </table>
@@ -764,15 +779,34 @@
                 <span class="opt-price">70–100 Kč/ks</span>
               </label>
 
-              <div class="counter span-2">
+              <label class="opt span-2">
+                <input type="checkbox" data-price="1000" data-price-max="1500" data-label="Obrábění spalovacích kanálů" data-chip="Spalovací kanály">
+                <span class="opt-box"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
+                <span class="opt-name">Obrábění spalovacích kanálů</span>
+                <span class="opt-price">1 000–1 500 Kč</span>
+              </label>
+
+              <div class="counter span-2" data-min="500" data-max="500" data-limit="24" data-label="Nová sedla ventilů" data-chip="Sedla a ventily">
+                <div>
+                  <span class="counter-name" id="seat-label">Počet nových sedel ventilů (výroba na soustruhu)</span>
+                  <span class="counter-sub">500 Kč / ks</span>
+                </div>
+                <div class="counter-ctrl" role="group" aria-labelledby="seat-label">
+                  <button type="button" class="c-minus" aria-label="Snížit počet sedel">−</button>
+                  <output class="c-count" aria-live="polite">0 ks</output>
+                  <button type="button" class="c-plus" aria-label="Zvýšit počet sedel">+</button>
+                </div>
+              </div>
+
+              <div class="counter span-2" data-min="1000" data-max="1500" data-limit="6" data-label="Zalomené žhavičky" data-chip="Zalomená žhavička">
                 <div>
                   <span class="counter-name" id="glow-label">Počet zalomených žhaviček (odvrtání / vytažení)</span>
                   <span class="counter-sub">1 000 – 1 500 Kč / ks</span>
                 </div>
                 <div class="counter-ctrl" role="group" aria-labelledby="glow-label">
-                  <button type="button" id="glow-minus" aria-label="Snížit počet žhaviček">−</button>
-                  <output id="glow-count" aria-live="polite">0 ks</output>
-                  <button type="button" id="glow-plus" aria-label="Zvýšit počet žhaviček">+</button>
+                  <button type="button" class="c-minus" aria-label="Snížit počet žhaviček">−</button>
+                  <output class="c-count" aria-live="polite">0 ks</output>
+                  <button type="button" class="c-plus" aria-label="Zvýšit počet žhaviček">+</button>
                 </div>
               </div>
             </div>
@@ -893,6 +927,7 @@
                 <button type="button" class="chip" aria-pressed="false" data-task="Tlakování">Tlakování</button>
                 <button type="button" class="chip" aria-pressed="false" data-task="Rovnání">Rovnání</button>
                 <button type="button" class="chip" aria-pressed="false" data-task="Svařování">Svařování</button>
+                <button type="button" class="chip" aria-pressed="false" data-task="Spalovací kanály">Spalovací kanály</button>
                 <button type="button" class="chip" aria-pressed="false" data-task="Sedla a ventily">Sedla a ventily</button>
                 <button type="button" class="chip" aria-pressed="false" data-task="Výměna vodítek">Výměna vodítek</button>
                 <button type="button" class="chip" aria-pressed="false" data-task="Zalomená žhavička">Zalomená žhavička</button>
@@ -956,7 +991,6 @@
       phone: '+420608308253',
       whatsapp: '420608308253'
     };
-    const GLOW_MIN = 1000, GLOW_MAX = 1500, GLOW_LIMIT = 6;
 
     const $ = (s, el = document) => el.querySelector(s);
     const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
@@ -967,11 +1001,12 @@
     const valveRadios = $$('input[name="valves"]');
     const valveLabels = $$('.valve-n');
     const resultEl = $('#calc-result');
-    const glowMinus = $('#glow-minus');
-    const glowPlus = $('#glow-plus');
-    const glowCountEl = $('#glow-count');
+    const counters = $$('.counter').map((el) => ({
+      el, n: 0,
+      min: Number(el.dataset.min), max: Number(el.dataset.max), limit: Number(el.dataset.limit),
+      minus: $('.c-minus', el), plus: $('.c-plus', el), out: $('.c-count', el)
+    }));
     let valves = 16;
-    let glow = 0;
 
     function summary() {
       let min = 0, max = 0;
@@ -987,21 +1022,24 @@
         labels.push(qty > 1 ? `${cb.dataset.label} (${valves}V)` : cb.dataset.label);
         if (cb.dataset.chip) chips.add(cb.dataset.chip);
       });
-      if (glow > 0) {
-        min += glow * GLOW_MIN;
-        max += glow * GLOW_MAX;
-        labels.push(`Zalomené žhavičky (${glow} ks)`);
-        chips.add('Zalomená žhavička');
-      }
+      counters.forEach((c) => {
+        if (c.n <= 0) return;
+        min += c.n * c.min;
+        max += c.n * c.max;
+        labels.push(`${c.el.dataset.label} (${c.n} ks)`);
+        if (c.el.dataset.chip) chips.add(c.el.dataset.chip);
+      });
       const price = min === max ? fmt(min) : `${fmt(min).replace(' Kč', '')} – ${fmt(max)}`;
       return { price, labels, chips };
     }
 
     function render() {
       resultEl.textContent = summary().price;
-      glowCountEl.textContent = `${glow} ks`;
-      glowMinus.disabled = glow <= 0;
-      glowPlus.disabled = glow >= GLOW_LIMIT;
+      counters.forEach((c) => {
+        c.out.textContent = `${c.n} ks`;
+        c.minus.disabled = c.n <= 0;
+        c.plus.disabled = c.n >= c.limit;
+      });
     }
 
     valveRadios.forEach((r) => r.addEventListener('change', () => {
@@ -1010,8 +1048,10 @@
       render();
     }));
     calcInputs.forEach((cb) => cb.addEventListener('change', render));
-    glowMinus.addEventListener('click', () => { if (glow > 0) { glow--; render(); } });
-    glowPlus.addEventListener('click', () => { if (glow < GLOW_LIMIT) { glow++; render(); } });
+    counters.forEach((c) => {
+      c.minus.addEventListener('click', () => { if (c.n > 0) { c.n--; render(); } });
+      c.plus.addEventListener('click', () => { if (c.n < c.limit) { c.n++; render(); } });
+    });
     render();
 
     /* ---------- Štítky úkonů ---------- */
